@@ -59,6 +59,6 @@ Attending the kick-off ceremony at Bitexco was an inspiring and proud experience
 * **Learning goes hand in hand with practice:** Knowledge will quickly be forgotten if not sharpened through real-world projects. Buildrathon is the perfect launchpad to actualize this mindset.
 
 ### IX. Some event photos
-![CMC](/images/CMC.jpg)
+![CMC](/ManTMSE192168/images/CMC.jpg)
 
 > Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
