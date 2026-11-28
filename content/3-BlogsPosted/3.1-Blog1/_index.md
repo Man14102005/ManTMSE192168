@@ -55,7 +55,7 @@ This blog demonstrates how to automate clinical medical coding by combining dete
 * Enforcing governance outside the model—by keeping routing logic in the orchestrator—provides a blueprint for safely adopting AI in highly regulated, mission-critical industries.
 
 ## Image
-![Medical coding workflow solution architecture](/images/L1.png)
+![Medical coding workflow solution architecture](/ManTMSE192168/images/L1.png)
 <p align="center"><em>Figure 1: Medical coding workflow solution architecture.</em></p>
 
 <br>
