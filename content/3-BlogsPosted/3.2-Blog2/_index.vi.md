@@ -41,17 +41,17 @@ Bài blog này trình bày cách xây dựng kiến trúc backend hiện đại,
 * Cơ sở dữ liệu hiện đại ngày nay không chỉ đơn thuần là nơi lưu trữ CRUD: bằng việc tích hợp tính nhất quán mạnh toàn cầu và đường truyền Zero-ETL trực tiếp vào nền tảng máy học, DynamoDB đã thu hẹp khoảng cách giữa logic game thời gian thực và năng lực phân tích dữ liệu AI quy mô lớn.
 
 ## Hình ảnh
-![MRSC được xác định phạm vi trong tập hợp các khu vực thuộc EU](/images/L2.png)
+![MRSC được xác định phạm vi trong tập hợp các khu vực thuộc EU](/ManTMSE192168/images/L2.png)
 <p align="center"><em>Hình 1: Kiến trúc giải pháp quy trình mã hóa y tế.</em></p>
 
 <br>
 
-![So sánh trước và sau khi sử dụng quy trình ETL tùy chỉnh so với tích hợp Zero-ETL](/images/L2.1.png)
+![So sánh trước và sau khi sử dụng quy trình ETL tùy chỉnh so với tích hợp Zero-ETL](/ManTMSE192168/images/L2.1.png)
 <p align="center"><em>Hình 2 – So sánh trước và sau khi sử dụng quy trình ETL tùy chỉnh so với tích hợp Zero-ETL.</em></p>
 
 <br>
 
-![Kiến trúc tham chiếu DynamoDB cho hệ thống backend trò chơi tích hợp AI](/images/L2.2.png)
+![Kiến trúc tham chiếu DynamoDB cho hệ thống backend trò chơi tích hợp AI](/ManTMSE192168/images/L2.2.png)
 <p align="center"><em>Hình 3 – Kiến trúc tham chiếu DynamoDB cho hệ thống backend trò chơi tích hợp AI</em></p>
 
 ## Link
