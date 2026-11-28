@@ -41,7 +41,7 @@ Bài blog này trình bày cách các tổ chức có thể giải quyết bài 
 * Chìa khóa để chuyển đổi từ "nhận biết mối đe dọa" sang "kết quả xử lý thực tế" nằm ở việc kết nối giữa viễn trắc kỹ thuật và bối cảnh vận hành của doanh nghiệp—điều mà chỉ có mô hình kết hợp giữa AI Agentic và chuyên gia con người mới có thể mang lại hiệu quả bền vững.
 
 ## Hình ảnh
-![Luồng dữ liệu đầu vào dựa trên sự kiện của Arctic Wolf trên AWS](/images/L3.png)
+![Luồng dữ liệu đầu vào dựa trên sự kiện của Arctic Wolf trên AWS](/ManTMSE192168/images/L3.png)
 <p align="center"><em>Luồng dữ liệu đầu vào dựa trên sự kiện của Arctic Wolf trên AWS</em></p>
 
 ## Link
