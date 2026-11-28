@@ -41,7 +41,7 @@ This blog demonstrates how organizations can eliminate security alert fatigue an
 * Turning raw detections into actionable operational outcomes requires closing the gap between cloud infrastructure events and business intent—a task best solved by marrying agentic AI workflows with specialized human accountability.
 
 ## Image
-![Arctic Wolf event-driven ingestion pipeline on AWS](/images/L3.png)
+![Arctic Wolf event-driven ingestion pipeline on AWS](/ManTMSE192168/images/L3.png)
 <p align="center"><em>Arctic Wolf event-driven ingestion pipeline on AWS</em></p>
 
 ## Link
