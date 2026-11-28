@@ -41,17 +41,17 @@ This blog demonstrates how to architect a modern, scalable, and resilient backen
 * Modern managed database services are evolving beyond simple CRUD operations: with built-in strong global consistency and native Zero-ETL analytics pipelines, DynamoDB bridges the gap between low-latency operational gameplay and real-time machine learning.
 
 ## Image
-![MRSC scoped to the EU Region set](/images/L2.png)
+![MRSC scoped to the EU Region set](/ManTMSE192168/images/L2.png)
 <p align="center"><em>Figure 1: Medical coding workflow solution architecture.</em></p>
 
 <br>
 
-![Before and after comparison of a custom ETL pipeline and a Zero-ETL integration](/images/L2.1.png)
+![Before and after comparison of a custom ETL pipeline and a Zero-ETL integration](/ManTMSE192168/images/L2.1.png)
 <p align="center"><em>Figure 2 – Before and after comparison of a custom ETL pipeline and a Zero-ETL integration.</em></p>
 
 <br>
 
-![DynamoDB reference architecture for an AI game backend](/images/L2.2.png)
+![DynamoDB reference architecture for an AI game backend](/ManTMSE192168/images/L2.2.png)
 <p align="center"><em>Figure 3 – DynamoDB reference architecture for an AI game backend</em></p>
 
 ## Link
