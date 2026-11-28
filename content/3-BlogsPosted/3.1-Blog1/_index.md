@@ -60,7 +60,7 @@ This blog demonstrates how to automate clinical medical coding by combining dete
 
 <br>
 
-![Medical coding decision flow with the three terminal outcomes in UML activity notation](/images/L1.1.png)
+![Medical coding decision flow with the three terminal outcomes in UML activity notation](/ManTMSE192168/images/L1.1.png)
 <p align="center"><em>Figure 2: Medical coding decision flow with the three terminal outcomes in UML activity notation.</em></p>
 
 ## Link ##
