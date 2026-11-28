@@ -1,4 +1,4 @@
-baseURL = https://github.com/Man14102005/ManTMSE192168.git
+baseURL = "https://github.com/Man14102005/ManTMSE192168.git"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
