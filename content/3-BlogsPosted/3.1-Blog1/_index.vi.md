@@ -55,7 +55,7 @@ Bài blog này trình bày cách tự động hóa quy trình mã hóa thuật n
 * Việc áp đặt cơ chế quản trị ra bên ngoài mô hình—bằng cách giữ logic định tuyến hoàn toàn trong bộ điều phối (**orchestrator**)—chính là bản thiết kế chuẩn mực để đưa AI vào các ngành công nghiệp đòi hỏi độ chính xác và tính tuân thủ cao một cách an toàn.
 
 ## Hình ảnh
-![Kiến trúc giải pháp quy trình mã hóa y tế](/images/L1.png)
+![Kiến trúc giải pháp quy trình mã hóa y tế](/ManTMSE192168/images/L1.png)
 <p align="center"><em>Hình 1: Kiến trúc giải pháp quy trình mã hóa y tế.</em></p>
 
 <br>
