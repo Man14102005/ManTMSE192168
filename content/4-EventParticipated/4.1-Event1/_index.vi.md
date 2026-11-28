@@ -60,6 +60,6 @@ Tham gia lễ khởi động tại Bitexco là một trải nghiệm tràn đầ
 * **Học đi đôi với hành:** Kiến thức sẽ nhanh chóng bị lãng quên nếu không được rèn giũa qua các dự án thực tế. Buildrathon chính là bệ phóng hoàn hảo để hiện thực hóa tư duy này.
 
 #### IX. Một số hình ảnh tại sự kiện
-![CMC](/images/CMC.jpg)
+![CMC](/ManTMSE192168/images/CMC.jpg)
 
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
