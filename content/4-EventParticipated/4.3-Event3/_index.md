@@ -10,7 +10,7 @@ pre: " <b> 4.3. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
 {{% /notice %}}
 
-# Summary Report: “Cloud Mastery 1 AWS”
+# Summary Report: “FCAJ x FPTU: Cloud Mastery 1”
 
 ### Program Objectives
 
