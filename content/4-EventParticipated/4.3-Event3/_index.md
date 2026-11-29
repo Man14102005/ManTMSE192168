@@ -10,115 +10,80 @@ pre: " <b> 4.3. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
 {{% /notice %}}
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Summary Report: “Cloud Mastery 1 AWS”
 
-### Event Objectives
+### Program Objectives
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Provide on-demand AWS Cloud and AI skill-building resources to help learners start or advance their cloud careers
+- Deliver real-world, hands-on technical skills authored directly by the teams who built AWS services
+- Help individuals prepare for and validate their expertise through practice exams and AWS Certifications
+- Enable organizations to upskill their teams at scale in cloud computing and generative AI
 
-### Speakers
+### Featured Stories & Community Voices
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- **Wendy Wong** – Data Analyst & AWS Data Hero (Built AWS Cloud skills and explored emerging technologies like Generative AI using an individual subscription)
+- **Chris Gonzales** – Former Band Director turned Cloud Architect (Transitioned careers by developing AWS skills through AWS Skill Builder)
 
 ### Key Highlights
 
-#### Identifying the drawbacks of legacy application architecture
+#### Flexible Learning Formats
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+- **Digital Courses (Self-paced)**: Access 900+ free self-paced digital courses covering all skill levels and AWS services with expert-built content and knowledge assessments
+- **Digital Classroom (Self-paced)**: Deepen expertise in focused topic areas with self-paced instructor-led videos, hands-on labs, knowledge checks, and course assessments (available with Individual Annual or Team subscriptions)
+- **AWS Classroom Training (Live)**: Live public or private classes led by AWS-certified instructors featuring presentations, discussions, hands-on labs, and personalized feedback
 
-#### Transitioning to modern application architecture – Microservices
+#### Learning Plans & Subscription Tiers
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+- **Free Learning Resources**: Access over 1,000 free learning resources to start building Cloud and AI skills immediately
+- **Individual Monthly Subscription ($29/month)**: Unlock full exam preparation materials and hands-on learning experiences
+- **Individual Annual Subscription ($449/year)**: Includes everything in the monthly plan plus expert-led guidance through Digital Classroom
+- **Team Subscription ($449/year)**: Upskill workforces at scale with experiential training and digital classrooms
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+#### Extended AWS Learning Ecosystem
 
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+- **AWS Live Training on Twitch**: Live interactive sessions with AWS experts for Q&A, community chat, and weekly reference materials
+- **AWS Training and Certification Community**: Peer network to connect, learn, and share knowledge with fellow AWS enthusiasts
+- **AWS Cloud Institute**: Online cloud skills program designed to help learners launch a career as a cloud developer within one year, regardless of technical background
+- **AWS Educate**: Free, self-paced pre-professional cloud training for learners aged 13 and older
+- **AWS Partner Training**: Tailored interactive learning experiences for AWS Partners
 
 ### Key Takeaways
 
-#### Design Mindset
+#### Structured Skill Progression
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+- **Learn → Practice → Prepare → Validate**: A clear four-step learning path from foundational concepts to exam readiness and certification
+- **Role-based & Solution-based tracks**: Curated learning paths tailored to specific career roles, AI skills, or cloud solutions
+- **Accessible entry points**: Over 1,000 free resources and beginner-friendly programs like AWS Educate and AWS Cloud Institute lower the barrier to entry
 
-#### Technical Architecture
+#### Hands-on & Practical Focus
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+- **Builder-authored content**: Courses are created directly by AWS service teams, ensuring accuracy and practical relevance
+- **Experiential learning**: Hands-on labs and practice exams bridge the gap between theoretical knowledge and real-world deployment
 
 ### Applying to Work
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+- **Explore the 1,000+ free resources**: Start with free self-paced digital courses covering foundational cloud concepts and AI
+- **Follow a structured certification path**: Use the Learn, Practice, Prepare, and Validate framework to prepare for upcoming AWS Certification exams
+- **Leverage hands-on labs**: Practice building real-world architectures in sandboxed environments before applying them to live projects
+- **Engage with live & community channels**: Join AWS Twitch live trainings and the Training & Certification community to stay updated and ask questions
 
-### Event Experience
+### Program Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Exploring **“AWS Skill Builder”** provided a clear, structured roadmap for building practical Cloud Computing and Artificial Intelligence expertise. Key experiences included:
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+#### Learning directly from AWS experts
+- Courses authored by the teams behind AWS services ensure up-to-date, practical insights across every skill level.
+- Real learner journeys—such as transitioning from non-tech backgrounds into Cloud Architect roles or mastering Generative AI—demonstrate the platform's real-world impact.
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+#### Hands-on technical preparation
+- Combining self-paced digital courses with hands-on labs and full exam prep materials makes it straightforward to validate skills through AWS Certifications.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+#### Community and ecosystem connection
+- Beyond self-paced modules, programs like AWS Live Training on Twitch and the AWS Training & Certification Community provide continuous support and peer interaction.
 
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+- Consistent, self-paced learning paired with hands-on labs is the most effective way to master AWS Cloud and AI technologies.
+- Utilizing structured role-based learning paths helps align technical skill development directly with career and project goals.  
 
 #### Some event photos
 *Add your event photos here*  
