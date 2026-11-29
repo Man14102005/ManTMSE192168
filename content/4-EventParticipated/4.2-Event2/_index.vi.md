@@ -1,6 +1,6 @@
 ---
 title: "Event 2"
-date: 2024-01-01
+date: 2026-09-29
 weight: 1
 chapter: false
 pre: " <b> 4.2. </b> "
@@ -10,116 +10,84 @@ pre: " <b> 4.2. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “AWS Cloud & AI Day Hanoi - Watch Party: Ho Chi Minh City”
 
-### Mục Đích Của Sự Kiện
+### Mục tiêu sự kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Mang chuyên môn của AWS, các công nghệ tiên tiến và hoạt động kết nối cộng đồng đến trực tiếp với các nhà phát triển, lãnh đạo CNTT và nhà hoạch định chiến lược doanh nghiệp
+- Chia sẻ các câu chuyện chuyển đổi số thực tế và kiến trúc đám mây hiện đại từ các doanh nghiệp tiêu biểu tại Việt Nam
+- Khám phá ứng dụng thực tiễn của Agentic AI (AI tác nhân), phân tích dữ liệu, di chuyển lên đám mây (cloud migration) và phát triển ứng dụng hiện đại
+- Cung cấp trải nghiệm học tập thực hành thông qua các workshop chuyên sâu, khu vực demo tương tác và giao lưu cộng đồng
 
-### Danh Sách Diễn Giả
+### Diễn giả
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Ông Hoàng Minh** – Thứ trưởng Bộ Khoa học và Công nghệ
+- **Bà Jennifer Wicks** – Đại sứ Hoa Kỳ tại Việt Nam
+- **Tiến sĩ Werner Vogels** – Giám đốc Công nghệ (CTO), Amazon.com
+- **Ông Eric Yeo** – Tổng Giám đốc khu vực Malaysia, Việt Nam và Đông Dương, AWS
+- **Bà Mai Lê** – Giám đốc Quản lý Sản phẩm, Katalon
+- **Tiến sĩ Jens Lottner** – Tổng Giám đốc (CEO), Techcombank
 
-### Nội Dung Nổi Bật
+### Những điểm nhấn chính
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Phiên Khai mạc (Keynote): “Why not make every idea possible?”
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- **Trao quyền cho nhà phát triển**: Cách AWS trang bị công cụ và tài nguyên giúp đội ngũ kỹ thuật vượt qua mọi giới hạn → Rút ngắn khoảng cách từ ý tưởng đến sản phẩm thực tế
+- **Hệ thống Agentic AI**: Ứng dụng các tác nhân AI tự chủ nhằm hỗ trợ lập trình viên, hiện đại hóa các hệ thống cũ và tăng cường bảo mật ở quy mô lớn
+- **Dấu ấn từ khách hàng thực tế**: Những bài học chuyển đổi số ấn tượng được chia sẻ trực tiếp từ các tổ chức hàng đầu như Techcombank và Katalon
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Các phiên chuyên đề & Workshop thực hành
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- **Hơn 30 phiên thảo luận chuyên sâu**: Được dẫn dắt bởi các kỹ sư và kiến trúc sư giải pháp của AWS, tập trung vào Agentic AI, phân tích dữ liệu, cloud migration, giải pháp theo ngành và phát triển ứng dụng hiện đại
+- **Workshop thực hành (Hands-on)**: Các khóa đào tạo nhanh và bài thực hành có hướng dẫn giúp nâng cao kỹ năng triển khai AWS Cloud thực tế
+- **Hoạt động 8-Bit Agents Activation**: Trải nghiệm tương tác cho phép người tham dự xây dựng và triển khai các AI agent chỉ trong vài phút để tự động giải quyết các thử thách
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Khu vực Hệ sinh thái & Cộng đồng
 
-#### Domain-Driven Design (DDD)
+- **Khu vực Triển lãm (Expo)**: Trải nghiệm trực tiếp các bản demo kỹ thuật và giải pháp tương tác từ AWS cùng đối tác
+- **Khu vực Startup (Startup Zone)**: Cung cấp nguồn tài nguyên kinh doanh và các bản demo thực tế từ các startup sử dụng AWS để giải quyết bài toán trong lĩnh vực Fintech, AI và Thương mại điện tử
+- **Khu vực Cộng đồng Nhà phát triển (Developer Community Zone)**: Không gian kết nối với những người cùng đam mê công nghệ và tìm hiểu về các cộng đồng AWS tại Việt Nam
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### Bài học rút ra (Key Takeaways)
 
-#### Event-Driven Architecture
+#### Tư duy về Cloud & AI
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- **Đổi mới lấy nhà phát triển làm trung tâm**: Sự kết hợp giữa khả năng mở rộng của đám mây và Agentic AI giúp xóa bỏ rào cản khi hiện thực hóa các ý tưởng phức tạp
+- **Gắn liền với bài toán kinh doanh thực tế**: Việc ứng dụng Cloud và AI chỉ thực sự thành công khi giải quyết đúng các thách thức cốt lõi của doanh nghiệp (như bài học từ lĩnh vực tài chính ngân hàng và kiểm thử phần mềm)
+- **Phát triển cùng cộng đồng**: Học hỏi liên tục thông qua các nhóm cộng đồng, workshop thực hành và trao đổi với đồng nghiệp giúp làm chủ công nghệ nhanh hơn
 
-#### Compute Evolution
+#### Trọng tâm Kỹ thuật & Kiến trúc
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- **Quy trình Agentic AI**: Chuyển dịch từ việc chỉ sử dụng AI tạo sinh đơn thuần sang xây dựng các tác nhân AI tự chủ có khả năng lập kế hoạch và thực thi nhiều bước
+- **Nền tảng Dữ liệu & Hiện đại hóa**: Hệ thống phân tích dữ liệu vững chắc và hạ tầng ứng dụng được hiện đại hóa là điều kiện tiên quyết để mở rộng AI hiệu quả
+- **Bảo mật và tính ổn định**: Tích hợp bảo mật ngay từ khâu hiện đại hóa hệ thống để đảm bảo sự phát triển bền vững cho doanh nghiệp
 
-#### Amazon Q Developer
+### Ứng dụng vào công việc
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Thử nghiệm Agentic AI**: Áp dụng kiến thức từ các phiên chuyên đề và hoạt động 8-Bit Agents để xây dựng các luồng tự động hóa nhỏ cho dự án hiện tại
+- **Hiện đại hóa ứng dụng và dữ liệu**: Áp dụng các phương pháp thực hành tốt nhất (best practices) của AWS vào phân tích dữ liệu và phát triển ứng dụng cloud-native
+- **Gắn kết với cộng đồng AWS**: Tích cực tham gia các cộng đồng nhà phát triển AWS để trao đổi kinh nghiệm và cập nhật công nghệ mới
+- **Chia sẻ kiến thức cho đội ngũ**: Tổng hợp các nội dung trọng tâm từ phiên Keynote và các phiên kỹ thuật để chia sẻ lại với đồng nghiệp
 
-### Những Gì Học Được
+### Trải nghiệm tham gia sự kiện
 
-#### Tư Duy Thiết Kế
+Tham dự **“AWS Cloud and AI Day Hanoi”** vào ngày 29/09/2026 là một trải nghiệm toàn diện và truyền cảm hứng, cho thấy tốc độ phát triển mạnh mẽ của Điện toán đám mây và Agentic AI tại Việt Nam. Những trải nghiệm nổi bật bao gồm:
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Học hỏi từ các lãnh đạo công nghệ toàn cầu và trong nước
+- Được lắng nghe trực tiếp chia sẻ từ **Tiến sĩ Werner Vogels (CTO, Amazon.com)** cùng đại diện cơ quan quản lý nhà nước, ban lãnh đạo AWS và các lãnh đạo cấp cao từ **Techcombank**, **Katalon** đã mang lại cả tầm nhìn công nghệ toàn cầu lẫn góc nhìn triển khai thực tế tại Việt Nam.
 
-#### Kiến Trúc Kỹ Thuật
+#### Trải nghiệm kỹ thuật thực tiễn
+- Việc tham gia các buổi workshop và trải nghiệm **8-Bit Agents Activation** giúp tôi hình dung rõ cách xây dựng, triển khai và kiểm thử nhanh một AI agent trên nền tảng AWS.
+- Tham quan khu vực **Expo** và **Startup Zone** mang lại góc nhìn sinh động về cách các startup Fintech, AI và Thương mại giải quyết bài toán thực tế bằng dịch vụ AWS.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+#### Kết nối và giao lưu cộng đồng
+- Khoảng thời gian tại **Developer Community Zone** và các giờ giải lao là cơ hội quý giá để kết nối với các lập trình viên, kiến trúc sư giải pháp của AWS và các đối tác công nghệ.
 
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+#### Bài học kinh nghiệm
+- Kết hợp **kiến trúc đám mây hiện đại** với **Agentic AI** giúp nâng cao đáng kể năng suất của đội ngũ kỹ thuật và tính linh hoạt cho doanh nghiệp.
+- Thực hành trực tiếp và chủ động kết nối cộng đồng là yếu tố then chốt để bắt nhịp với tốc độ đổi mới nhanh chóng của Cloud và AI.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
+![HN](/ManTMSE192168/images/HN.jpg)
+
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
