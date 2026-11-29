@@ -1,9 +1,9 @@
 ---
-title: "Events Participated"
+title: "Events 3"
 date: 2024-01-01
-weight: 4
+weight: 1
 chapter: false
-pre: " <b> 4. </b> "
+pre: " <b> 4.3 </b> "
 ---
 
 {{% notice warning %}}
