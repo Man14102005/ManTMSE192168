@@ -32,7 +32,7 @@ Trong suốt kỳ thực tập, tôi đã tham gia ba sự kiện riêng biệt,
 &emsp;**Vai trò trong sự kiện:** Người tham dự 
 
 ### [Event 3](/images/4.3-Event3/)
-&emsp;**Tên sự kiện:** Cloud Mastery
+&emsp;**Tên sự kiện:** FCAJ x FPTU: Cloud Mastery 1
 
 &emsp;**Thời gian:** 09:00, Thứ Bảy, Ngày 14/11/2026
 
