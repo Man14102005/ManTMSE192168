@@ -32,7 +32,7 @@ Throughout my internship, I engaged in three distinct events that delivered imme
 &emsp;**Role:** Participant  
 
 ### [Event 3](4.3-Event3/)  
-&emsp;**Event Name:** Cloud Mastery 
+&emsp;**Event Name:** FCAJ x FPTU: Cloud Mastery 1 
 
 &emsp;**Date & Time:** 09:00, Saturday, November 14, 2026  
 
