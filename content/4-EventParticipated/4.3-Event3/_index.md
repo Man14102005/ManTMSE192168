@@ -86,6 +86,7 @@ Exploring **“AWS Skill Builder”** provided a clear, structured roadmap for b
 - Utilizing structured role-based learning paths helps align technical skill development directly with career and project goals.  
 
 #### Some event photos
-![MST](/ManTMSE192168/images/MST-1.jpg) 
+![MST](/ManTMSE192168/images/MST-1.jpg)
+![MST](/ManTMSE192168/images/MST-2.jpg)
 
 > Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
