@@ -10,116 +10,83 @@ pre: " <b> 4.3. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+# Bài thu hoạch “FCAJ x FPTU: Cloud Mastery 1”
 
-### Mục Đích Của Sự Kiện
+### Mục tiêu chương trình
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+- Cung cấp tài nguyên xây dựng kỹ năng Đám mây AWS và AI theo yêu cầu giúp học viên bắt đầu hoặc thăng tiến sự nghiệp
+- Trang bị kỹ năng thực tế ngoài đời thật thông qua nội dung do chính các đội ngũ xây dựng dịch vụ AWS biên soạn
+- Hỗ trợ học viên ôn luyện, thi thử và xác thực chuyên môn trước nhà tuyển dụng thông qua các chứng chỉ AWS
+- Giúp doanh nghiệp nâng cao kỹ năng Cloud và AI tạo sinh cho đội ngũ nhân sự trên quy mô lớn
 
-### Danh Sách Diễn Giả
+### Câu chuyện Học viên Tiêu biểu
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- **Wendy Wong** – Chuyên viên phân tích dữ liệu kiêm AWS Data Hero (Xây dựng kỹ năng Đám mây AWS và khám phá các công nghệ mới nổi như AI tạo sinh thông qua gói đăng ký cá nhân)
+- **Chris Gonzales** – Từ giám đốc ban nhạc chuyển hướng thành Kiến trúc sư đám mây (Phát triển kỹ năng AWS từ nền tảng phi kỹ thuật nhờ AWS Skill Builder)
 
-### Nội Dung Nổi Bật
+### Những điểm nhấn chính
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+#### Các hình thức đào tạo linh hoạt
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+- **Khóa học kỹ thuật số (nhịp độ cá nhân)**: Truy cập hơn 900 khóa học miễn phí bao phủ mọi cấp độ kỹ năng và dịch vụ AWS kèm bài đánh giá kiến thức
+- **Lớp học kỹ thuật số (nhịp độ cá nhân)**: Đào tạo chuyên sâu theo từng chủ đề thông qua video do giảng viên hướng dẫn, phòng thí nghiệm thực hành (hands-on labs) và bài kiểm tra (áp dụng cho gói Cá nhân Năm hoặc Nhóm)
+- **Khóa đào tạo trên lớp của AWS (trực tiếp)**: Lớp học công khai hoặc riêng tư do giảng viên đạt chứng nhận AWS giảng dạy trực tiếp/trực tuyến với thảo luận, thực hành lab và phản hồi cá nhân
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+#### Các gói học tập & Đăng ký
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- **Tài liệu học tập miễn phí**: Truy cập hơn 1.000 tài liệu miễn phí để bắt đầu xây dựng kỹ năng Đám mây AWS và AI ngay lập tức
+- **Gói đăng ký tháng cá nhân (29 USD/tháng)**: Mở khóa bộ tài liệu luyện thi đầy đủ và trải nghiệm học tập thực tế
+- **Gói đăng ký năm cá nhân (449 USD/năm)**: Bao gồm toàn bộ quyền lợi gói tháng cộng thêm Lớp học kỹ thuật số có giảng viên hướng dẫn
+- **Gói đăng ký nhóm (449 USD/năm)**: Đào tạo và nâng cao kỹ năng lực lượng lao động trên quy mô lớn
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+#### Hệ sinh thái Học tập & Cộng đồng Mở rộng
 
-#### Domain-Driven Design (DDD)
+- **Đào tạo AWS trực tiếp trên Twitch**: Giao lưu trực tiếp với chuyên gia AWS, đặt câu hỏi và nhận tài liệu tham khảo hàng tuần
+- **Cộng đồng AWS Training and Certification**: Mạng lưới kết nối, học hỏi và chia sẻ kinh nghiệm cùng những người đam mê AWS
+- **AWS Cloud Institute**: Chương trình đào tạo trực tuyến giúp khởi tạo sự nghiệp nhà phát triển đám mây trong vòng 1 năm mà không yêu cầu nền tảng kỹ thuật trước đó
+- **AWS Educate**: Đào tạo tiền chuyên nghiệp miễn phí theo nhịp độ cá nhân dành cho học viên từ 13 tuổi trở lên
+- **Đào tạo dành cho Đối tác AWS**: Trải nghiệm học tập tương tác thiết kế riêng cho các đối tác của AWS
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+### Bài học rút ra (Key Takeaways)
 
-#### Event-Driven Architecture
+#### Lộ trình phát triển kỹ năng bài bản
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+- **Tìm hiểu → Thi thử → Chuẩn bị → Xác thực**: Quy trình 4 bước rõ ràng giúp nắm vững kiến thức nền tảng đến khi đạt chứng chỉ quốc tế
+- **Lộ trình theo vai trò & giải pháp**: Các khóa học được phân chia khoa học theo định hướng nghề nghiệp, kỹ năng AI hoặc từng giải pháp đám mây cụ thể
+- **Dễ dàng tiếp cận**: Hơn 1.000 tài nguyên miễn phí cùng các chương trình như AWS Educate và AWS Cloud Institute giúp người mới bắt đầu dễ dàng tiếp cận
 
-#### Compute Evolution
+#### Chú trọng thực hành thực tế
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+- **Nội dung chuẩn xác từ đội ngũ AWS**: Tài liệu do chính đội ngũ phát triển dịch vụ AWS biên soạn đảm bảo tính cập nhật và sát với thực tế triển khai
+- **Học đi đôi với hành**: Sự kết hợp giữa lý thuyết, bài kiểm tra kiến thức và phòng lab thực hành giúp thu hẹp khoảng cách từ học tập đến làm việc thực tế
 
-#### Amazon Q Developer
+### Ứng dụng vào công việc
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+- **Khai thác kho 1.000+ tài liệu miễn phí**: Bắt đầu với các khóa học kỹ thuật số miễn phí về kiến thức nền tảng Cloud và AI
+- **Học tập theo lộ trình 4 bước**: Áp dụng quy trình Tìm hiểu – Thi thử – Chuẩn bị – Xác thực để ôn luyện cho các kỳ thi chứng chỉ AWS
+- **Tận dụng phòng lab thực hành**: Thực hành triển khai kiến trúc trên môi trường mô phỏng trước khi áp dụng vào dự án thực tế
+- **Tham gia cộng đồng và các buổi livestream**: Theo dõi các buổi đào tạo trực tiếp trên Twitch và tham gia cộng đồng AWS Training & Certification để giải đáp vướng mắc
 
-### Những Gì Học Được
+### Trải nghiệm nền tảng
 
-#### Tư Duy Thiết Kế
+Tìm hiểu về **“AWS Skill Builder”** mang lại một lộ trình học tập rõ ràng và toàn diện để phát triển năng lực về Điện toán đám mây và Trí tuệ nhân tạo. Những điểm ấn tượng nổi bật bao gồm:
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Học hỏi trực tiếp từ đội ngũ chuyên gia AWS
+- Các khóa học do chính những người xây dựng dịch vụ AWS thiết kế giúp đảm bảo tính thực tiễn cao ở mọi cấp độ.
+- Những câu chuyện chuyển đổi nghề nghiệp thực tế của các học viên cho thấy hiệu quả rõ rệt của nền tảng trong việc phát triển sự nghiệp Cloud và AI.
 
-#### Kiến Trúc Kỹ Thuật
+#### Chuẩn bị kỹ thuật bài bản và thực tế
+- Việc kết hợp các khóa học theo nhịp độ cá nhân cùng phòng thí nghiệm thực hành và bộ đề thi thử giúp quá trình ôn luyện chứng chỉ AWS trở nên hiệu quả và có định hướng hơn.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+#### Kết nối cộng đồng và hệ sinh thái hỗ trợ
+- Bên cạnh việc tự học, các kênh như AWS Live trên Twitch và cộng đồng Training & Certification tạo môi trường tương tác liên tục với chuyên gia và người học khác.
 
-#### Chiến Lược Hiện Đại Hóa
-
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
-
-### Ứng Dụng Vào Công Việc
-
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
-
-### Trải nghiệm trong event
-
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
-
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
-
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
-
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
-
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+#### Bài học kinh nghiệm
+- Duy trì việc học tập theo nhịp độ cá nhân kết hợp thực hành lab thường xuyên là phương pháp hiệu quả nhất để làm chủ công nghệ AWS Cloud và AI.
 
 #### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
+![MST](/ManTMSE192168/images/MST-1.jpg)
+![MST](/ManTMSE192168/images/MST-2.jpg)
+
+
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
