@@ -22,11 +22,11 @@ pre: " <b> 1.2. </b> "
 
 | Thứ | Nhiệm vụ thực hiện | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | :---: | :--- | :---: | :---: | :--- |
-| **2** | - Ôn tập các khái niệm IAM đã học từ Tuần 2.<br>- Tìm hiểu các khái niệm cơ bản về Amazon VPC và mạng đám mây.<br>- Hiểu về dải phân bổ IP (CIDR blocks), địa chỉ IPv4 và kiến trúc VPC. | 21/09/2026 | 22/09/2026 | [AWS Study Group - Introduce](https://000011.awsstudygroup.com/vi/1-introduce/) |
-| **3** | - Tạo một Custom VPC.<br>- Cấu hình Public Subnet và Private Subnet.<br>- Tìm hiểu cách các bảng định tuyến (Route Tables) hoạt động bên trong VPC. | 22/09/2026 | 22/09/2026 | [AWS Study Group - Create VPC](https://000011.awsstudygroup.com/vi/3-createvpc/) |
-| **4** | - Tạo và cấu hình Internet Gateway.<br>- Liên kết (Associate) Route Tables với các Subnet tương ứng.<br>- Kiểm tra kết nối Internet từ Public Subnet. | 22/09/2026 | 23/09/2026 | [AWS Study Group - Create Gateway](https://000011.awsstudygroup.com/vi/4-creategateway/) |
-| **5** | - Khởi tạo một EC2 instance nằm bên trong Custom VPC.<br>- Cấu hình Security Groups và Network ACLs.<br>- Kiểm thử kết nối SSH vào EC2 instance. | 23/09/2026 | 25/09/2026 | [AWS Study Group - Launch Instance](https://000011.awsstudygroup.com/vi/5-launchinstance/) |
-| **6** | - Rà soát lại kiến trúc VPC đã tạo trong tuần.<br>- Xử lý sự cố mạng (troubleshoot) nếu có.<br>- Hoàn thành bài lab thực hành và tổng kết các kiến thức đã học. | 26/09/2026 | 27/09/2026 | [AWS Study Group - Cleanup](https://000011.awsstudygroup.com/vi/6-cleanup/) |
+| **T2** | - Ôn tập các khái niệm IAM đã học từ Tuần 2.<br>- Tìm hiểu các khái niệm cơ bản về Amazon VPC và mạng đám mây.<br>- Hiểu về dải phân bổ IP (CIDR blocks), địa chỉ IPv4 và kiến trúc VPC. | 21/09/2026 | 22/09/2026 |  |
+| **T3** | - Tạo một Custom VPC.<br>- Cấu hình Public Subnet và Private Subnet.<br>- Tìm hiểu cách các bảng định tuyến (Route Tables) hoạt động bên trong VPC. | 22/09/2026 | 22/09/2026 | [AWS Study Group - Create VPC](https://docs.aws.amazon.com/vpc/latest/userguide/create-vpc.html) |
+| **T4** | - Tạo và cấu hình Internet Gateway.<br>- Liên kết (Associate) Route Tables với các Subnet tương ứng.<br>- Kiểm tra kết nối Internet từ Public Subnet. | 22/09/2026 | 23/09/2026 | [AWS Study Group - Create Gateway](https://docs.aws.amazon.com/vpc/latest/userguide/working-with-igw.html) |
+| **T5** | - Khởi tạo một EC2 instance nằm bên trong Custom VPC.<br>- Cấu hình Security Groups và Network ACLs.<br>- Kiểm thử kết nối SSH vào EC2 instance. | 23/09/2026 | 25/09/2026 | [AWS Study Group - Launch Instance](https://blog.devgenius.io/launching-an-ec2-in-custom-vpc-2f55d721b89) |
+| **T6** | - Rà soát lại kiến trúc VPC đã tạo trong tuần.<br>- Xử lý sự cố mạng (troubleshoot) nếu có.<br>- Hoàn thành bài lab thực hành và tổng kết các kiến thức đã học. | 26/09/2026 | 27/09/2026 | [AWS Study Group - Cleanup](https://builder.aws.com/content/3KhQ6DsRL02nfBb3GpHnaa7jTiY/building-my-first-aws-network-a-hands-on-vpc-lab) |
 
 ### Kết quả đạt được trong Tuần 2:
 - **Nắm vững nền tảng VPC:** Hiểu rõ mục đích cốt lõi của Amazon Virtual Private Cloud (VPC) trong việc xây dựng các môi trường mạng đám mây an toàn và cô lập.
