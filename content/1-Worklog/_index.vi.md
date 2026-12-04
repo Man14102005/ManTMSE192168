@@ -10,7 +10,7 @@ pre: " <b> 1. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-### Những công việc làm trong 3 tháng đi thực tập ở FCAJ x FPTU: ###
+## Những công việc làm trong 3 tháng đi thực tập ở FCAJ x FPTU: ##
 
 **Tuần 1:** [Giới thiệu về AWS và AWS Identity and Access Management (IAM)](1.1-week1/)
 
