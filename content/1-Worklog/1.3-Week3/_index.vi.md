@@ -20,11 +20,11 @@ pre: " <b> 1.3. </b> "
 
 | Thứ | Nhiệm vụ thực hiện | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | :---: | :--- | :---: | :---: | :--- |
-| **2** | - Tham gia buổi định hướng thực tập.<br>- Làm quen với mentor và các thành viên khác của chương trình First Cloud AI Journey.<br>- Đọc nội quy thực tập và nắm rõ lộ trình học tập. | 28/09/2026 | 28/09/2026 | |
-| **3** | - Tìm hiểu nền tảng về AWS và Điện toán đám mây.<br>- Nghiên cứu các nhóm dịch vụ chính của AWS, bao gồm Compute (Máy tính), Storage (Lưu trữ), Networking (Mạng) và Database (Cơ sở dữ liệu).<br>- Ghi chú mục đích và các trường hợp sử dụng phổ biến của từng nhóm dịch vụ. | 28/09/2026 | 30/09/2026 | [AWS Study Group - Prerequisite](https://000003.awsstudygroup.com/vi/3-prerequisite/) |
-| **4** | - Tạo tài khoản AWS Free Tier.<br>- Khám phá AWS Management Console.<br>- Cài đặt AWS CLI trên máy tính cá nhân.<br>- Cấu hình Access Key, Secret Access Key và Default Region.<br>- Chạy các lệnh AWS CLI cơ bản để kiểm tra cấu hình. | 31/09/2026 | 01/10/2026 | [AWS Study Group - Prerequisite](https://000003.awsstudygroup.com/vi/3-prerequisite/) |
-| **5** | - Tìm hiểu kiến thức cơ bản về Amazon EC2.<br>- Nghiên cứu về Instance Types, AMI, EBS và Elastic IP.<br>- Tìm hiểu cách tạo Key Pair và kết nối với EC2 instance qua SSH. | 02/10/2026 | 03/10/2026 | [AWS Study Group - Prerequisite](https://000003.awsstudygroup.com/vi/3-prerequisite/) |
-| **6** | - Khởi tạo một Amazon EC2 instance.<br>- Cấu hình Security Group.<br>- Kết nối với EC2 instance qua SSH.<br>- Gắn thêm ổ đĩa EBS và kiểm tra hoạt động của instance. | 03/10/2026 | 04/10/2026 | [AWS Study Group - Prerequisite](https://000003.awsstudygroup.com/vi/3-prerequisite/) |
+| **T2** | - Tham gia buổi định hướng thực tập.<br>- Làm quen với mentor và các thành viên khác của chương trình First Cloud AI Journey.<br>- Đọc nội quy thực tập và nắm rõ lộ trình học tập. | 28/09/2026 | 28/09/2026 | |
+| **T3** | - Tìm hiểu nền tảng về AWS và Điện toán đám mây.<br>- Nghiên cứu các nhóm dịch vụ chính của AWS, bao gồm Compute (Máy tính), Storage (Lưu trữ), Networking (Mạng) và Database (Cơ sở dữ liệu).<br>- Ghi chú mục đích và các trường hợp sử dụng phổ biến của từng nhóm dịch vụ. | 28/09/2026 | 30/09/2026 | [AWS Study Group - Prerequisite](https://medium.com/@maitrikmakwana18/cloud-computing-aws-fundamentals-explained-e83b1dc75277) |
+| **T4** | - Tạo tài khoản AWS Free Tier.<br>- Khám phá AWS Management Console.<br>- Cài đặt AWS CLI trên máy tính cá nhân.<br>- Cấu hình Access Key, Secret Access Key và Default Region.<br>- Chạy các lệnh AWS CLI cơ bản để kiểm tra cấu hình. | 31/09/2026 | 01/10/2026 |  |
+| **T5** | - Tìm hiểu kiến thức cơ bản về Amazon EC2.<br>- Nghiên cứu về Instance Types, AMI, EBS và Elastic IP.<br>- Tìm hiểu cách tạo Key Pair và kết nối với EC2 instance qua SSH. | 02/10/2026 | 03/10/2026 | [AWS Study Group - Prerequisite](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) |
+| **T6** | - Khởi tạo một Amazon EC2 instance.<br>- Cấu hình Security Group.<br>- Kết nối với EC2 instance qua SSH.<br>- Gắn thêm ổ đĩa EBS và kiểm tra hoạt động của instance. | 03/10/2026 | 04/10/2026 | [AWS Study Group - Prerequisite](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/concepts.html) |
 
 
 ### Kết quả đạt được tuần 3:
