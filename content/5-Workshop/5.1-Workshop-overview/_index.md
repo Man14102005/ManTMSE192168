@@ -14,7 +14,7 @@ The **Plant Disease Detection** system is designed to provide rapid, accurate, a
 
 The application accepts standard **JPEG** or **PNG** leaf photographs taken from smartphones or cameras, analyzes the visual symptoms using a fine-tuned deep learning model, and outputs ranked disease predictions along with statistical confidence scores.
 
-![Plant Disease Detection Mobile UI](/images/5-Workshop/plant-disease/frontend-mobile.png?width=700px)
+![Plant Disease Detection Mobile UI](/ManTMSE192168/images/GD.jpg?width=400px)
 
 ---
 
