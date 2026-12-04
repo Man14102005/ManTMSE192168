@@ -130,7 +130,6 @@ aws cloudwatch put-metric-alarm \
 ### 5.5.3 Security Hardening & Least Privilege
 
 The architecture adheres strictly to AWS Well-Architected security best practices:
-
 ```mermaid
 flowchart TD
     subgraph Security_Best_Practices ["Security Controls Applied"]
@@ -141,7 +140,6 @@ flowchart TD
         P5["Non-Root Execution: User nextjs & appuser"]
     end
 ```
-
 1. **Private S3 Bucket:** S3 Block Public Access is completely enabled. Model weights are accessible solely by authenticated requests bearing the EC2 instance's assumed IAM role.
 2. **Elimination of Long-Lived Credentials:** No access keys, secret keys, or private SSH keys are stored in source control or on the server file system.
 3. **Read-Only Container Mounts:** The model weights directory `/app/artifacts` is mounted into the container with the `:ro` flag, ensuring the inference engine cannot mutate model checkpoints.
