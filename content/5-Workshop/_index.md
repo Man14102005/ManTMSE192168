@@ -39,7 +39,9 @@ A single **Amazon EC2** instance hosts a responsive **Next.js** web frontend and
 
 ---
 
-### End-to-End Operational Pipeline
+### Deployment Overview
+
+The diagram summarizes the release path. Detailed architecture is in [5.3](5.3-architecture-design/); manual deployment steps are in [5.4](5.4-deployment-strategy/).
 
 ```mermaid
 flowchart LR
