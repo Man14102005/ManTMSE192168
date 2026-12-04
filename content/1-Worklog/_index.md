@@ -10,7 +10,7 @@ pre: " <b> 1. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
 
-## Tasks undertaken during the 3-month internship at FCAJ x FPTU: ##
+## This worklog captures my 12-week internship experience in the First Cloud Journey (FCAJ) program. Across three months, my journey evolved from mastering core AWS fundamentals and cloud networking to architecting serverless, containerized, and AI-powered solutions, concluding with a capstone project and published technical blogs: ##
 
 **Week 1:** [Introduction to AWS & AWS Identity and Access Management (IAM)](1.1-week1/)
 
