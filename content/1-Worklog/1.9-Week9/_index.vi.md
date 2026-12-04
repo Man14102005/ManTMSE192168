@@ -25,7 +25,7 @@ pre: " <b> 1.9. </b> "
 | **T3** | - Tìm hiểu kiến trúc và mô hình thực thi của AWS Lambda.<br>- Tạo Lambda Functions bằng Python hoặc Node.js.<br>- Kiểm tra Lambda Functions bằng Test Events (Sự kiện kiểm tra). | 10/11/2026 | 11/11/2026 | [AWS Study Group - Lambda Function](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html) |
 | **T4** | - Tìm hiểu Amazon API Gateway.<br>- Tạo REST API tích hợp với AWS Lambda.<br>- Kiểm tra các yêu cầu API (API requests) bằng trình duyệt hoặc Postman. | 12/11/2026 | 12/11/2026 | [AWS Study Group - API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-tutorials.html) |
 | **T5** | - Tìm hiểu cách AWS Lambda tích hợp với các dịch vụ như Amazon S3 và Amazon CloudWatch.<br>- Cấu hình Lambda Triggers (Trình kích hoạt Lambda).<br>- Giám sát quá trình thực thi Lambda thông qua CloudWatch Logs. | 13/11/2026 | 13/11/2026 | [AWS Study Group - Event Source](https://docs.aws.amazon.com/AmazonS3/latest/userguide/olap-examples.html) |
-| **T6** | - Xem xét lại ứng dụng Serverless đã hoàn thiện.<br>- Khắc phục các sự cố triển khai (nếu có).<br>- Tổng hợp kiến thức đã học và hoàn thành bài thực hành Tuần 10. | 14/11/2026 | 15/11/2026 | [AWS Study Group - Monitoring](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-serverless-service.html) |
+| **T6** | - Xem xét lại ứng dụng Serverless đã hoàn thiện.<br>- Khắc phục các sự cố triển khai (nếu có). | 14/11/2026 | 15/11/2026 | [AWS Study Group - Monitoring](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-serverless-service.html) |
 
 
 ### Kết quả đạt được tuần 9:
