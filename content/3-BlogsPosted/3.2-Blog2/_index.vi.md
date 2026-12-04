@@ -9,7 +9,7 @@ pre: " <b> 3.2. </b> "
 ⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
 {{% /notice %}}
 
-# NÂNG CẤP BACKEND GAME TÍCH HỢP AI VỚI AMAZON DYNAMODB
+# AWS Ops Agent: Bước tiến tiếp theo của AWS DevOps Agent
 
 ## Tổng quan ##
 Bài viết công bố bước tiến hóa từ **AWS DevOps Agent** thành **AWS Ops Agent**, một trung tâm điều khiển AI hợp nhất giúp chuyển dịch hoạt động vận hành đám mây từ xử lý sự cố bị động sang quản lý chủ động và tự động hóa. Dựa trên trí tuệ vận hành thực tế, **AWS Ops Agent** liên tục học hỏi cấu trúc liên kết ứng dụng, các thành phần phụ thuộc và quy luật vận hành để ngăn chặn các thay đổi gây lỗi trước khi triển khai, đẩy nhanh quá trình khắc phục sự cố liên nhóm và tối ưu hóa hạ tầng trên AWS, đa đám mây lẫn tại chỗ, đồng thời vẫn giữ quyền kiểm soát các quyết định quan trọng trong tay con người.
