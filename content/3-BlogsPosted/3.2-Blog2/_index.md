@@ -45,4 +45,4 @@ This blog post announces the evolution of **AWS DevOps Agent** into **AWS Ops Ag
 <p align="center"><em>Figure 1: High-level architectural diagram of the AWS Ops Agent.</em></p>
 
 ## Link
-- AWS Cloud Operations Blog: [High-level architectural diagram of the AWS Ops Agent](https://aws.amazon.com/vi/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/)
+- AWS Cloud Operations Blog: [AWS Ops Agent: The Next Evolution of AWS DevOps Agent](https://aws.amazon.com/vi/blogs/mt/aws-ops-agent-evolution-of-aws-devops-agent/)
