@@ -20,11 +20,11 @@ pre: " <b> 1.11. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | :---: | :--- | :---: | :---: | :--- |
-| **2** | - Ôn tập CloudFormation.<br>- Tìm hiểu các khái niệm CI/CD và AWS Developer Tools. | 23/11/2026 | 24/11/2026 | [AWS Study Group](https://000139.awsstudygroup.com/) |
-| **3** | - Tìm hiểu AWS CodeCommit và CodeBuild.<br>- Tạo Kho lưu trữ (Repository) và cấu hình Build. | 24/11/2026 | 25/11/2026 | [AWS Study Group - Build SAM Pipeline](https://000139.awsstudygroup.com/2-build-sam-pipeline/) |
-| **4** | - Tìm hiểu AWS CodeDeploy.<br>- Triển khai ứng dụng lên Amazon EC2. | 26/11/2026 | 26/11/2026 | [AWS Study Group - Build Pipeline for Frontend](https://000139.awsstudygroup.com/3-build-pipeline-for-frontend/) |
-| **5** | - Tìm hiểu AWS CodePipeline.<br>- Xây dựng CI/CD Pipeline. | 27/11/2026 | 27/11/2026 | [AWS Study Group](https://000139.awsstudygroup.com/) |
-| **6** | - Kiểm tra Pipeline và hoàn thành bài thực hành. | 28/11/2026 | 29/11/2026 | [AWS Study Group - Test Web Operation](https://000139.awsstudygroup.com/4-test-web-operation/) |
+| **T2** | - Ôn tập CloudFormation.<br>- Tìm hiểu các khái niệm CI/CD và AWS Developer Tools. | 23/11/2026 | 24/11/2026 | [AWS Study Group]([https://000139.awsstudygroup.com/](https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-cicd-litmus/understanding-cicd.html)) |
+| **T3** | - Tìm hiểu AWS CodeCommit và CodeBuild.<br>- Tạo Kho lưu trữ (Repository) và cấu hình Build. | 24/11/2026 | 25/11/2026 | [AWS Study Group - CodeCommit](https://docs.aws.amazon.com/codecommit/latest/userguide/getting-started-cc.html).<br> [AWS Study Group - CodeBuild](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html) |
+| **T4** | - Tìm hiểu AWS CodeDeploy.<br>- Triển khai ứng dụng lên Amazon EC2. | 26/11/2026 | 26/11/2026 | [AWS Study Group - Build Pipeline for Frontend](https://docs.aws.amazon.com/codedeploy/latest/userguide/tutorials.html) |
+| **T5** | - Tìm hiểu AWS CodePipeline.<br>- Xây dựng CI/CD Pipeline. | 27/11/2026 | 27/11/2026 | [AWS Study Group](https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials.html) |
+| **T6** | - Kiểm tra Pipeline và hoàn thành bài thực hành. | 28/11/2026 | 29/11/2026 |  |
 
 
 ### Kết quả đạt được tuần 11:
