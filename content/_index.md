@@ -31,7 +31,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 14/09/2026 to 14/12/2026
 
-![Your profile picture](/ManTMSE192168/images/avarta.png)
+![Your profile picture](/ManTMSE192168/images/avarta.png?500px)
 
 ### Report Content
 
