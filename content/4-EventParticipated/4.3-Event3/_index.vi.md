@@ -87,6 +87,7 @@ Tìm hiểu về **“AWS Skill Builder”** mang lại một lộ trình học 
 #### Một số hình ảnh khi tham gia sự kiện
 ![MST](/ManTMSE192168/images/MST-1.jpg)
 ![MST](/ManTMSE192168/images/MST-2.jpg)
-
+![MST](/ManTMSE192168/images/MST-3.jpg)
+![MST](/ManTMSE192168/images/MST-4.jpg)
 
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
