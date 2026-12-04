@@ -44,26 +44,14 @@ Một máy ảo **Amazon EC2** đóng vai trò máy chủ lưu trữ cho hai con
 Sơ đồ tóm tắt luồng phát hành. Xem [5.3](5.3-architecture-design/) để hiểu kiến trúc và [5.4](5.4-deployment-strategy/) để làm theo các bước triển khai thủ công.
 
 ```mermaid
-flowchart LR
-    Dev[Lập trình viên / Git Push] --> GHA[GitHub Actions CI/CD]
-    GHA -->|Kiểm thử & Đóng gói| GHCR[GitHub Container Registry]
-    
-    subgraph AWS_Cloud ["Hạ tầng Đám mây AWS (ap-southeast-2)"]
-        subgraph EC2_Host ["Máy chủ Amazon EC2"]
-            FE["Container Frontend Next.js (:3000)"]
-            BE["Container Backend FastAPI (:8000)"]
-            CW_Agent["CloudWatch Agent (Thu thập Metrics)"]
-            FE -->|Gọi API suy luận| BE
-        end
-        
-        S3["Amazon S3 Bucket (Lưu Model Private)"] -->|Gắn ổ đĩa Chỉ đọc| BE
-        BE -->|stdout / stderr| CW_Logs["CloudWatch Logs (/plant-disease)"]
-        CW_Agent -->|mem_used_percent| CW_Alarm["Cảnh báo RAM CloudWatch (>85%)"]
-        CW_Alarm -->|Kích hoạt| SNS["Amazon SNS Topic (Email Thông báo)"]
-    end
-    
-    GHCR -->|Triển khai Images| EC2_Host
-    Client["Trình duyệt Điện thoại / Máy tính"] -->|HTTP :3000| FE
+graph LR
+    Dev["Lập trình viên"] -->|push lên master| CI["GitHub Actions<br/>kiểm thử và build"]
+    CI -->|phát hành image| GHCR["GHCR"]
+    Train["Huấn luyện model cục bộ"] -->|tải artifacts lên| S3["S3 riêng tư"]
+    GHCR -->|kéo image thủ công| EC2["Một máy EC2<br/>Next.js + FastAPI"]
+    S3 -->|tải artifacts và kiểm tra hash| EC2
+    User["Trình duyệt"] -->|HTTP| EC2
+    EC2 -->|log và metrics máy chủ| CW["CloudWatch"]
 ```
 
 ---
