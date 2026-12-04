@@ -9,10 +9,7 @@ pre: " <b> 1. </b> "
 {{% notice warning %}}
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
-
-**On this page**, you will need to introduce your worklog. **How** did you complete it? How many weeks did you take to complete the program? **What** did you do in those weeks?
-
-Typically, and as a standard, a worklog is carried out over about 3 months (throughout the internship period) with weekly contents as follows:
+Tasks undertaken during the 3-month internship at FCAJ x FPTU:
 
 **Week 1:** [Introduction to AWS & AWS Identity and Access Management (IAM)](1.1-week1/)
 
