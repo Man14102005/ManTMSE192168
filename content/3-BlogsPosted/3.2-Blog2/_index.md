@@ -41,7 +41,7 @@ This blog post announces the evolution of **AWS DevOps Agent** into **AWS Ops Ag
 - Capabilities like **Agent Space Constellations** and **Memory Dreaming** directly solve two of the hardest challenges in large-scale production environments: cross-team communication bottlenecks during multi-service outages and outdated operational runbooks.
 
 ## Image
-![MRSC scoped to the EU Region set](/ManTMSE192168/images/BLOG-2.png)
+![MRSC scoped to the EU Region set](/ManTMSE192168/images/BLOG-2.jpg)
 <p align="center"><em>Figure 1: High-level architectural diagram of the AWS Ops Agent.</em></p>
 
 ## Link
