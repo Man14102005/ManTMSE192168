@@ -23,7 +23,7 @@ pre: " <b> 1.5. </b> "
 | **Tue** | - Study the supported database engines, including MySQL, PostgreSQL, MariaDB, SQL Server, and Oracle.<br>- Learn the process of creating an Amazon RDS instance. | 13/10/2026 | 13/10/2026 | [AWS Study Group - Prerequisite](https://aws.amazon.com/vi/rds/features/) |
 | **Wed** | - Launch an Amazon RDS instance.<br>- Configure networking, security groups, and database credentials.<br>- Practice connecting to the database using a database client. | 13/10/2026 | 15/10/2026 | [AWS Study Group - Access RDS](https://aws.amazon.com/vi/rds/features/) |
 | **Thu** | - Learn about automated backups, snapshots, and Multi-AZ deployment.<br>- Explore database monitoring through Amazon CloudWatch.<br>- Practice managing database backups. | 16/10/2026 | 17/10/2026 | [AWS Study Group - Modify RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/USER_WorkingWithAutomatedBackups.html) |
-| **Fri** | - Review the RDS deployment.<br>- Test database connectivity and management tasks.<br>- Complete the Week 5 hands-on exercises and summarize the knowledge learned. | 17/10/2026 | 18/10/2026 | [AWS Study Group - Cleanup](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html) |
+| **Fri** | - Review the RDS deployment.<br>- Test database connectivity and management tasks.. | 17/10/2026 | 18/10/2026 | [AWS Study Group - Cleanup](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/blue-green-deployments-overview.html) |
 
 ### Week 5 Achievements:
 - Comprehended the core purpose of Amazon Relational Database Service (Amazon RDS) and recognized the operational advantages of leveraging fully managed databases on AWS.
