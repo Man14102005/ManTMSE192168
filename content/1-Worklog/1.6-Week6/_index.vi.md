@@ -24,7 +24,7 @@ pre: " <b> 1.6. </b> "
 | **T3** | - Nghiên cứu cách hoạt động của Application Load Balancer (ALB).<br>- Thực hành tạo Target Group và cấu hình Health Checks cho các EC2 instances. | 19/10/2026 | 20/10/2026 | [AWS Study Group - Prerequisite](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html) |
 | **T4** | - Triển khai Application Load Balancer.<br>- Đăng ký nhiều EC2 instances vào Target Group.<br>- Kiểm tra việc phân bổ lưu lượng truy cập qua các EC2 instances. | 20/10/2026 | 22/10/2026 | [AWS Study Group - Create ALB](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/create-application-load-balancer.html) |
 | **T5** | - Tìm hiểu về Amazon EC2 Auto Scaling.<br>- Tạo Launch Template và Auto Scaling Group.<br>- Cấu hình các chính sách mở rộng (scaling policies) dựa trên mức sử dụng CPU. | 23/10/2026 | 24/10/2026 | [AWS Study Group - Create ASG](https://docs.aws.amazon.com/autoscaling/ec2/userguide/get-started-with-ec2-auto-scaling.html) |
-| **T6** | - Xác minh hoạt động của Load Balancer và Auto Scaling Group.<br>- Mô phỏng lưu lượng truy cập ứng dụng để quan sát các sự kiện Scale Out và Scale In.<br>- Ôn tập các chủ đề trong tuần và hoàn thành bài thực hành. | 24/10/2026 | 25/10/2026 | [AWS Study Group - Cleanup](https://docs.aws.amazon.com/autoscaling/ec2/userguide/tutorial-ec2-auto-scaling-load-balancer.html) |
+| **T6** | - Xác minh hoạt động của Load Balancer và Auto Scaling Group.<br>- Mô phỏng lưu lượng truy cập ứng dụng để quan sát các sự kiện Scale Out và Scale In. | 24/10/2026 | 25/10/2026 | [AWS Study Group - Cleanup](https://docs.aws.amazon.com/autoscaling/ec2/userguide/tutorial-ec2-auto-scaling-load-balancer.html) |
 
 
 ### Kết quả đạt được tuần 6:
