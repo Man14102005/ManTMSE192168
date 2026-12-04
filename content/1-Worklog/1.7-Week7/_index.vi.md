@@ -25,7 +25,7 @@ pre: " <b> 1.7. </b> "
 | **T3** | - Tìm hiểu về CloudWatch Metrics, Logs và Dashboards.<br>- Thực hành giám sát hiệu suất của EC2 instance.<br>- Tạo các CloudWatch Dashboards tùy chỉnh. | 27/10/2026 | 28/10/2026 | [AWS Study Group - Create Dashboard](https://aws.amazon.com/vi/cloudwatch/getting-started/) |
 | **T4** | - Cấu hình CloudWatch Alarms dựa trên mức sử dụng CPU và bộ nhớ.<br>- Kiểm tra thông báo cảnh báo bằng Amazon SNS.<br>- Xem xét trạng thái cảnh báo và các số liệu (metrics). | 29/10/2026 | 29/10/2026 | [AWS Study Group - Create Alarm](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/US_AlarmAtThresholdEC2.html) |
 | **T5** | - Tìm hiểu về AWS CloudTrail.<br>- Kích hoạt CloudTrail và xem xét các hoạt động API được ghi lại.<br>- Phân tích các hành động của người dùng và sự kiện tài khoản thông qua CloudTrail logs. | 30/10/2026 | 30/10/2026 | [AWS Study Group - CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
-| **T6** | - Xem xét lại các cấu hình giám sát và ghi nhật ký.<br>- Xác minh CloudWatch dashboards, alarms và CloudTrail logs.<br>- Tổng hợp kiến thức đã học và hoàn thành các bài thực hành Tuần 9. | 31/10/2026 | 01/11/2026 | [AWS Study Group - Clean Up](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/monitoring-on-aws-how-to-choose.html) |
+| **T6** | - Xem xét lại các cấu hình giám sát và ghi nhật ký.<br>- Xác minh CloudWatch dashboards, alarms và CloudTrail logs. | 31/10/2026 | 01/11/2026 | [AWS Study Group - Clean Up](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/monitoring-on-aws-how-to-choose.html) |
 
 
 ### Kết quả đạt được tuần 7:
