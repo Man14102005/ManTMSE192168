@@ -23,7 +23,7 @@ pre: " <b> 1.4. </b> "
 | **Tue** | - Create an Amazon S3 Bucket.<br>- Practice uploading, downloading, and deleting objects.<br>- Learn how data is organized inside an S3 Bucket. | 06/10/2026 | 07/10/2026 | [AWS Study Group - Create Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
 | **Wed** | - Learn about Bucket Policies and IAM Policies for Amazon S3.<br>- Configure access permissions for an S3 Bucket.<br>- Verify access permissions using different IAM users. | 07/10/2026 | 08/10/2026 | [AWS Study Group - Bucket Policy](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-policy-language-overview.html) |
 | **Thu** | - Study S3 Versioning and Lifecycle Rules.<br>- Enable Versioning for an S3 Bucket.<br>- Create Lifecycle Rules to manage stored objects automatically. | 08/10/2026 | 09/10/2026 | [AWS Study Group - Versioning](https://aws.amazon.com/vi/s3/?trk=bdbb278d-6d78-4cd9-9c3b-82aca1fe11a5&sc_channel=ps) |
-| **Fri** | - Practice storing and managing files in Amazon S3.<br>- Review the security settings of the S3 Bucket.<br>- Summarize the knowledge learned and complete the Week 4 hands-on exercises. | 10/10/2026 | 11/10/2026 | |                                                                               
+| **Fri** | - Practice storing and managing files in Amazon S3.<br>- Review the security settings of the S3 Bucket. | 10/10/2026 | 11/10/2026 | |                                                                               
 
 ### Week 4 Achievements:
 - Grasped the core functionality of Amazon Simple Storage Service (Amazon S3) and its pivotal role in scalable cloud data storage.
