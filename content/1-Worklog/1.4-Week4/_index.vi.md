@@ -19,11 +19,11 @@ pre: " <b> 1.4. </b> "
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | :---: | :--- | :---: | :---: | :--- |
-| **2** | - Ôn tập các khái niệm Amazon VPC đã học ở tuần trước.<br>- Tìm hiểu cơ bản về Amazon S3 và các trường hợp sử dụng phổ biến.<br>- Nghiên cứu các khái niệm về Buckets, Objects và Storage Classes. | 05/10/2026 | 05/10/2026 | [AWS Study Group - Introduce](https://000009.awsstudygroup.com/vi/1-introduce/) |
-| **3** | - Tạo Amazon S3 Bucket.<br>- Thực hành tải lên, tải xuống và xóa objects.<br>- Tìm hiểu cách tổ chức dữ liệu bên trong S3 Bucket. | 06/10/2026 | 07/10/2026 | [AWS Study Group - Create Bucket](https://000009.awsstudygroup.com/vi/3-createbucket/) |
-| **4** | - Tìm hiểu về Bucket Policies và IAM Policies cho Amazon S3.<br>- Cấu hình quyền truy cập cho S3 Bucket.<br>- Xác minh quyền truy cập sử dụng các IAM users khác nhau. | 07/10/2026 | 08/10/2026 | [AWS Study Group - Bucket Policy](https://000009.awsstudygroup.com/vi/4-bucketpolicy/) |
-| **5** | - Nghiên cứu S3 Versioning và Lifecycle Rules.<br>- Bật tính năng Versioning (Lập phiên bản) cho S3 Bucket.<br>- Tạo Lifecycle Rules (Quy tắc vòng đời) để tự động quản lý các objects được lưu trữ. | 08/10/2026 | 09/10/2026 | [AWS Study Group - Versioning](https://000009.awsstudygroup.com/vi/5-versioning/) |
-| **6** | - Thực hành lưu trữ và quản lý tệp trong Amazon S3.<br>- Đánh giá lại các cài đặt bảo mật của S3 Bucket.<br>- Tổng hợp kiến thức đã học và hoàn thành các bài thực hành Tuần 4. | 10/10/2026 | 11/10/2026 | 
+| **T2** | - Ôn tập các khái niệm Amazon VPC đã học ở tuần trước.<br>- Tìm hiểu cơ bản về Amazon S3 và các trường hợp sử dụng phổ biến.<br>- Nghiên cứu các khái niệm về Buckets, Objects và Storage Classes. | 05/10/2026 | 05/10/2026 | [AWS Study Group - Introduce](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| **T3** | - Tạo Amazon S3 Bucket.<br>- Thực hành tải lên, tải xuống và xóa objects.<br>- Tìm hiểu cách tổ chức dữ liệu bên trong S3 Bucket. | 06/10/2026 | 07/10/2026 | [AWS Study Group - Create Bucket](https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html) |
+| **T4** | - Tìm hiểu về Bucket Policies và IAM Policies cho Amazon S3.<br>- Cấu hình quyền truy cập cho S3 Bucket.<br>- Xác minh quyền truy cập sử dụng các IAM users khác nhau. | 07/10/2026 | 08/10/2026 | [AWS Study Group - Bucket Policy](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-policy-language-overview.html) |
+| **T5** | - Nghiên cứu S3 Versioning và Lifecycle Rules.<br>- Bật tính năng Versioning (Lập phiên bản) cho S3 Bucket.<br>- Tạo Lifecycle Rules (Quy tắc vòng đời) để tự động quản lý các objects được lưu trữ. | 08/10/2026 | 09/10/2026 | [AWS Study Group - Versioning](https://aws.amazon.com/vi/s3/?trk=bdbb278d-6d78-4cd9-9c3b-82aca1fe11a5&sc_channel=ps) |
+| **T6** | - Thực hành lưu trữ và quản lý tệp trong Amazon S3.<br>- Đánh giá lại các cài đặt bảo mật của S3 Bucket.<br>- Tổng hợp kiến thức đã học và hoàn thành các bài thực hành Tuần 4. | 10/10/2026 | 11/10/2026 | 
 
 ### Kết quả đạt được tuần 4:
 - Nắm vững chức năng cốt lõi của Amazon Simple Storage Service (Amazon S3) và vai trò quan trọng của nó trong việc lưu trữ dữ liệu đám mây có khả năng mở rộng.
