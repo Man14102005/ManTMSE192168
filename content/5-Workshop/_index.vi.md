@@ -39,7 +39,9 @@ Một máy ảo **Amazon EC2** đóng vai trò máy chủ lưu trữ cho hai con
 
 ---
 
-### Sơ đồ Quy trình Vận hành Toàn diện
+### Sơ đồ Tổng quan Triển khai
+
+Sơ đồ tóm tắt luồng phát hành. Xem [5.3](5.3-architecture-design/) để hiểu kiến trúc và [5.4](5.4-deployment-strategy/) để làm theo các bước triển khai thủ công.
 
 ```mermaid
 flowchart LR
