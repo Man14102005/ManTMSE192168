@@ -21,11 +21,11 @@ pre: " <b> 1.11. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | :---: | :--- | :---: | :---: | :--- |
-| **Mon** | - Review CloudFormation.<br>- Learn CI/CD concepts and AWS Developer Tools. | 23/11/2026 | 24/11/2026 | [AWS Study Group](https://000139.awsstudygroup.com/) |
-| **Tue** | - Learn AWS CodeCommit and CodeBuild.<br>- Create Repository and configure Build. | 24/11/2026 | 25/11/2026 | [AWS Study Group - Build SAM Pipeline](https://000139.awsstudygroup.com/2-build-sam-pipeline/) |
-| **Wed** | - Learn AWS CodeDeploy.<br>- Deploy applications to Amazon EC2. | 26/11/2026 | 26/11/2026 | [AWS Study Group - Build Pipeline for Frontend](https://000139.awsstudygroup.com/3-build-pipeline-for-frontend/) |
-| **Thu** | - Learn AWS CodePipeline.<br>- Build a CI/CD Pipeline. | 27/11/2026 | 27/11/2026 | [AWS Study Group](https://000139.awsstudygroup.com/) |
-| **Fri** | - Test the Pipeline and complete the lab. | 28/11/2026 | 29/11/2026 | [AWS Study Group - Test Web Operation](https://000139.awsstudygroup.com/4-test-web-operation/) |
+| **Mon** | - Review CloudFormation.<br>- Learn CI/CD concepts and AWS Developer Tools. | 23/11/2026 | 24/11/2026 | [AWS Study Group](https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-cicd-litmus/understanding-cicd.html) |
+| **Tue** | - Learn AWS CodeCommit and CodeBuild.<br>- Create Repository and configure Build. | 24/11/2026 | 25/11/2026 | [AWS Study Group - CodeCommit](https://docs.aws.amazon.com/codecommit/latest/userguide/getting-started-cc.html).<br> [AWS Study Group - CodeBuild](https://docs.aws.amazon.com/codebuild/latest/userguide/welcome.html) |
+| **Wed** | - Learn AWS CodeDeploy.<br>- Deploy applications to Amazon EC2. | 26/11/2026 | 26/11/2026 | [AWS Study Group - Build Pipeline for Frontend](https://docs.aws.amazon.com/codedeploy/latest/userguide/tutorials.html) |
+| **Thu** | - Learn AWS CodePipeline.<br>- Build a CI/CD Pipeline. | 27/11/2026 | 27/11/2026 | [AWS Study Group](https://docs.aws.amazon.com/codepipeline/latest/userguide/tutorials.html) |
+| **Fri** | - Test the Pipeline and complete the lab. | 28/11/2026 | 29/11/2026 |  |
 
 ### Week 11 Achievements:
 
