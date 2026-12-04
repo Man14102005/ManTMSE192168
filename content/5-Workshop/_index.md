@@ -44,26 +44,14 @@ A single **Amazon EC2** instance hosts a responsive **Next.js** web frontend and
 The diagram summarizes the release path. Detailed architecture is in [5.3](5.3-architecture-design/); manual deployment steps are in [5.4](5.4-deployment-strategy/).
 
 ```mermaid
-flowchart LR
-    Dev[Developer / Git Push] --> GHA[GitHub Actions CI/CD]
-    GHA -->|Build & Test| GHCR[GitHub Packages / GHCR]
-    
-    subgraph AWS_Cloud ["AWS Cloud (ap-southeast-2)"]
-        subgraph EC2_Host ["Amazon EC2 Instance"]
-            FE["Next.js Frontend Container (:3000)"]
-            BE["FastAPI Backend Container (:8000)"]
-            CW_Agent["CloudWatch Agent (Host Metrics)"]
-            FE -->|Inference Call| BE
-        end
-        
-        S3["Amazon S3 Bucket (Private Checkpoints)"] -->|Mount Read-Only| BE
-        BE -->|stdout / stderr| CW_Logs["CloudWatch Logs (/plant-disease)"]
-        CW_Agent -->|mem_used_percent| CW_Alarm["CloudWatch RAM Alarm (>85%)"]
-        CW_Alarm -->|Trigger| SNS["Amazon SNS Topic (Email Alert)"]
-    end
-    
-    GHCR -->|Deploy Images| EC2_Host
-    Client["User Mobile / Desktop Browser"] -->|HTTP :3000| FE
+graph LR
+    Dev["Developer"] -->|push to master| CI["GitHub Actions<br/>test and build"]
+    CI -->|publish images| GHCR["GHCR"]
+    Train["Local model workflow"] -->|upload artifacts| S3["Private S3"]
+    GHCR -->|manual pull| EC2["Single EC2 host<br/>Next.js + FastAPI"]
+    S3 -->|manual download and hash check| EC2
+    User["Browser"] -->|HTTP| EC2
+    EC2 -->|logs and host metrics| CW["CloudWatch"]
 ```
 
 ---
