@@ -21,7 +21,7 @@ The **Plant Disease Detection** project has successfully progressed from local P
 
 A single **Amazon EC2** instance hosts a responsive **Next.js** web frontend and a high-performance **FastAPI CPU inference service**. **Amazon S3** provides secure, decoupled storage for versioned deep learning model weights, while **Amazon CloudWatch** and **Amazon SNS** collect real-time operational telemetry, host metrics, and dispatch proactive memory saturation alarms.
 
-![Plant Disease Detection UI Preview](/images/5-Workshop/plant-disease/frontend-mobile.png?width=750px)
+![Plant Disease Detection UI Preview](/ManTMSE192168/images/GD.jpg?width=750px)
 
 ---
 
