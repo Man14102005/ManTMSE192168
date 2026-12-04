@@ -21,11 +21,11 @@ pre: " <b> 1.8. </b> "
 
 | Ngày | Nhiệm vụ | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | :---: | :--- | :---: | :---: | :--- |
-| **2** | - Ôn tập các khái niệm Serverless Computing đã học ở tuần trước.<br>- Tìm hiểu cơ bản về containerization và Docker.<br>- Nghiên cứu sự khác biệt giữa máy ảo (virtual machines) và containers. | 02/11/2026 | 03/11/2026 | [AWS Study Group - Introduce](https://aws.amazon.com/what-is/serverless-computing/) |
-| **3** | - Cài đặt Docker và tìm hiểu các lệnh Docker cơ bản.<br>- Tạo Docker Images sử dụng Dockerfiles.<br>- Thực hành build (xây dựng) và chạy các containers trên máy cục bộ. | 03/11/2026 | 04/11/2026 | [AWS Study Group - Install Docker](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html) |
-| **4** | - Tìm hiểu về Amazon Elastic Container Registry (Amazon ECR).<br>- Tạo một kho lưu trữ container riêng (private container repository).<br>- Đẩy (Push) Docker Images từ máy cục bộ lên Amazon ECR. | 05/11/2026 | 05/11/2026 | [AWS Study Group - Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html) |
-| **5** | - Tìm hiểu về Amazon Elastic Container Service (Amazon ECS).<br>- Tạo ECS Cluster, Task Definition và Service.<br>- Triển khai một ứng dụng được container hóa sử dụng Amazon ECS. | 06/11/2026 | 06/11/2026 | [AWS Study Group - Amazon ECS](https://000068.awsstudygroup.com/3-amazon-ecs/) |
-| **6** | - Xác minh việc triển khai của ứng dụng container hóa.<br>- Giám sát trạng thái container và khắc phục các sự cố triển khai.<br>- Tổng hợp kiến thức đã học và hoàn thành các bài thực hành Tuần 11. | 07/11/2026 | 08/11/2026 | 
+| **T2** | - Ôn tập các khái niệm Serverless Computing đã học ở tuần trước.<br>- Tìm hiểu cơ bản về containerization và Docker.<br>- Nghiên cứu sự khác biệt giữa máy ảo (virtual machines) và containers. | 02/11/2026 | 03/11/2026 | [AWS Study Group - Introduce](https://aws.amazon.com/what-is/serverless-computing/) |
+| **T3** | - Cài đặt Docker và tìm hiểu các lệnh Docker cơ bản.<br>- Tạo Docker Images sử dụng Dockerfiles.<br>- Thực hành build (xây dựng) và chạy các containers trên máy cục bộ. | 03/11/2026 | 04/11/2026 | [AWS Study Group - Install Docker](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html) |
+| **T4** | - Tìm hiểu về Amazon Elastic Container Registry (Amazon ECR).<br>- Tạo một kho lưu trữ container riêng (private container repository).<br>- Đẩy (Push) Docker Images từ máy cục bộ lên Amazon ECR. | 05/11/2026 | 05/11/2026 | [AWS Study Group - Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html) |
+| **T5** | - Tìm hiểu về Amazon Elastic Container Service (Amazon ECS).<br>- Tạo ECS Cluster, Task Definition và Service.<br>- Triển khai một ứng dụng được container hóa sử dụng Amazon ECS. | 06/11/2026 | 06/11/2026 | [AWS Study Group - Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
+| **T6** | - Xác minh việc triển khai của ứng dụng container hóa.<br>- Giám sát trạng thái container và khắc phục các sự cố triển khai.<br>- Tổng hợp kiến thức đã học và hoàn thành các bài thực hành Tuần 11. | 07/11/2026 | 08/11/2026 | 
 
 ### Kết quả đạt được tuần 8:
 
