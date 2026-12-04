@@ -48,4 +48,4 @@ This blog post explains how to use **EC2 Image Builder** to fully automate the c
 <p align="center"><em>Figure 1: EC2 Image Builder Automated Image Pipeline</em></p>
 
 ## Link
-- Desktop and Application Streaming: [AUTOMATE CUSTOM IMAGE BUILDS WITH EC2 IMAGE BUILDER FOR AMAZON WORKSPACES](https://aws.amazon.com/vi/blogs/desktop-and-application-streaming/automate-custom-image-builds-with-ec2-image-builder-for-amazon-workspaces/)
+- Desktop and Application Streaming: [link](https://aws.amazon.com/vi/blogs/desktop-and-application-streaming/automate-custom-image-builds-with-ec2-image-builder-for-amazon-workspaces/)
