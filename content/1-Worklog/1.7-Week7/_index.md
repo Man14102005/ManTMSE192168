@@ -25,7 +25,7 @@ pre: " <b> 1.7. </b> "
 | **Tue** | - Learn about CloudWatch Metrics, Logs, and Dashboards.<br>- Practice monitoring EC2 instance performance.<br>- Create custom CloudWatch Dashboards. | 27/10/2026 | 28/10/2026 | [AWS Study Group - Create Dashboard](https://aws.amazon.com/vi/cloudwatch/getting-started/) |
 | **Wed** | - Configure CloudWatch Alarms based on CPU utilization and memory usage.<br>- Test alarm notifications using Amazon SNS.<br>- Review alarm status and metrics. | 29/10/2026 | 29/10/2026 | [AWS Study Group - Create Alarm](https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/US_AlarmAtThresholdEC2.html) |
 | **Thu** | - Learn about AWS CloudTrail.<br>- Enable CloudTrail and review recorded API activities.<br>- Analyze user actions and account events through CloudTrail logs. | 30/10/2026 | 30/10/2026 | [AWS Study Group - CloudTrail](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-user-guide.html) |
-| **Fri** | - Review monitoring and logging configurations.<br>- Verify CloudWatch dashboards, alarms, and CloudTrail logs.<br>- Summarize the knowledge learned and complete the Week 9 hands-on exercises. | 31/10/2026 | 01/11/2026 | [AWS Study Group - Clean Up](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/monitoring-on-aws-how-to-choose.html) |
+| **Fri** | - Review monitoring and logging configurations.<br>- Verify CloudWatch dashboards, alarms, and CloudTrail logs. | 31/10/2026 | 01/11/2026 | [AWS Study Group - Clean Up](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/monitoring-on-aws-how-to-choose.html) |
 
 ### Week 7 Achievements:
 
