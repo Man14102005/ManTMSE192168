@@ -10,7 +10,7 @@ pre: " <b> 1. </b> "
 ⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
 {{% /notice %}}
 
-### Tasks undertaken during the 3-month internship at FCAJ x FPTU: ###
+#### Tasks undertaken during the 3-month internship at FCAJ x FPTU: ####
 
 **Week 1:** [Introduction to AWS & AWS Identity and Access Management (IAM)](1.1-week1/)
 
