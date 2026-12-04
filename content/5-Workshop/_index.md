@@ -19,9 +19,11 @@ pre: " <b> 5. </b> "
 
 The **Plant Disease Detection** project has successfully progressed from local PyTorch research to a containerized, production-grade cloud deployment on Amazon Web Services (AWS). 
 
-A single **Amazon EC2** instance hosts a responsive **Next.js** web frontend and a high-performance **FastAPI CPU inference service**. **Amazon S3** provides secure, decoupled storage for versioned deep learning model weights, while **Amazon CloudWatch** and **Amazon SNS** collect real-time operational telemetry, host metrics, and dispatch proactive memory saturation alarms.
+A single **Amazon EC2** instance hosts a responsive **Next.js** web frontend and a high-performance **FastAPI CPU inference service**. **Amazon S3** provides secure, decoupled storage for versioned deep 
 
-![Plant Disease Detection UI Preview](/ManTMSE192168/images/GD.jpg?width=750px)
+learning model weights, while **Amazon CloudWatch** and **Amazon SNS** collect real-time operational telemetry, host metrics, and dispatch proactive memory saturation alarms.
+
+![Plant Disease Detection UI Preview](/ManTMSE192168/images/GD.jpg?width=400px)
 
 ---
 
