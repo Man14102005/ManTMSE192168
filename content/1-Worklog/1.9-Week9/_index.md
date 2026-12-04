@@ -21,11 +21,11 @@ pre: " <b> 1.9. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | :---: | :--- | :---: | :---: | :--- |
-| **Mon** | - Review Amazon CloudWatch and AWS CloudTrail concepts learned in the previous week.<br>- Learn the fundamentals of Serverless Computing and its advantages.<br>- Study the role of AWS Lambda in Serverless architectures. | 09/11/2026 | 10/11/2026 | [AWS Study Group - Introduce](https://aws.amazon.com/what-is/serverless-computing/) |
+| **Mon** | - Review Docker concepts learned in the previous week.<br>- Learn the fundamentals of Serverless Computing and its advantages.<br>- Study the role of AWS Lambda in Serverless architectures. | 09/11/2026 | 10/11/2026 | [AWS Study Group - Introduce](https://aws.amazon.com/what-is/serverless-computing/) |
 | **Tue** | - Learn the architecture and execution model of AWS Lambda.<br>- Create Lambda Functions using Python or Node.js.<br>- Test Lambda Functions using Test Events. | 10/11/2026 | 11/11/2026 | [AWS Study Group - Lambda Function](https://docs.aws.amazon.com/lambda/latest/dg/lambda-runtime-environment.html) |
 | **Wed** | - Learn Amazon API Gateway.<br>- Create a REST API integrated with AWS Lambda.<br>- Test API requests using a browser or Postman. | 12/11/2026 | 12/11/2026 | [AWS Study Group - API Gateway](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-tutorials.html) |
 | **Thu** | - Learn how AWS Lambda integrates with services such as Amazon S3 and Amazon CloudWatch.<br>- Configure Lambda Triggers.<br>- Monitor Lambda execution through CloudWatch Logs. | 13/11/2026 | 13/11/2026 | [AWS Study Group - Event Source](https://docs.aws.amazon.com/AmazonS3/latest/userguide/olap-examples.html) |
-| **Fri** | - Review the completed Serverless application.<br>- Troubleshoot deployment issues if any.<br>- Summarize the knowledge learned and complete the Week 10 hands-on lab. | 14/11/2026 | 15/11/2026 | [AWS Study Group - Monitoring](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-serverless-service.html) |
+| **Fri** | - Review the completed Serverless application.<br>- Troubleshoot deployment issues if any. | 14/11/2026 | 15/11/2026 | [AWS Study Group - Monitoring](https://docs.aws.amazon.com/decision-guides/latest/decision-guides/choosing-aws-serverless-service.html) |
 
 ### Week 9 Achievements:
 
