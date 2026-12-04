@@ -21,7 +21,7 @@ Dự án **Nhận diện Bệnh lá Cây trồng (Plant Disease Detection)** đ�
 
 Một máy ảo **Amazon EC2** đóng vai trò máy chủ lưu trữ cho hai container độc lập: giao diện web **Next.js** có thiết kế responsive tối ưu cho thiết bị di động và dịch vụ suy luận trí tuệ nhân tạo **FastAPI CPU**. Dịch vụ **Amazon S3** đảm bảo lưu trữ an toàn, tách biệt cho các tệp trọng số mô hình đã qua kiểm thử mã băm, trong khi **Amazon CloudWatch** và **Amazon SNS** phụ trách giám sát tài nguyên hệ thống theo thời gian thực và tự động phát cảnh báo khi bộ nhớ tiệm cận ngưỡng quá tải.
 
-![Giao diện Ứng dụng Phân loại Bệnh lá](/images/5-Workshop/plant-disease/frontend-mobile.png?width=750px)
+![Giao diện Ứng dụng Phân loại Bệnh lá](/ManTMSE192168/images/GD.jpg?width=400px)
 
 ---
 
