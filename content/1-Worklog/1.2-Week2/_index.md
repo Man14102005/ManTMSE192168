@@ -22,11 +22,11 @@ pre: " <b> 1.2. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | :---: | :--- | :---: | :---: | :--- |
-| **Mon** | - Review the IAM concepts learned in Week 2.<br>- Learn the basic concepts of Amazon VPC and cloud networking.<br>- Understand CIDR blocks, IPv4 addressing, and VPC architecture. | 21/09/2026 | 22/09/2026 | [AWS Study Group - Introduce](https://000011.awsstudygroup.com/vi/1-introduce/) |
-| **Tue** | - Create a custom VPC.<br>- Configure Public and Private Subnets.<br>- Learn how Route Tables work within a VPC. | 22/09/2026 | 22/09/2026 | [AWS Study Group - Create VPC](https://000011.awsstudygroup.com/vi/3-createvpc/) |
-| **Wed** | - Create and configure an Internet Gateway.<br>- Associate Route Tables with Subnets.<br>- Verify Internet connectivity from the Public Subnet. | 22/09/2026 | 23/09/2026 | [AWS Study Group - Create Gateway](https://000011.awsstudygroup.com/vi/4-creategateway/) |
-| **Thu** | - Launch an EC2 instance inside the custom VPC.<br>- Configure Security Groups and Network ACLs.<br>- Test SSH connectivity to the EC2 instance. | 23/09/2026 | 25/09/2026 | [AWS Study Group - Launch Instance](https://000011.awsstudygroup.com/vi/5-launchinstance/) |
-| **Fri** | - Review the VPC architecture created during the week.<br>- Troubleshoot networking issues if any.<br>- Complete the hands-on lab and summarize the knowledge learned. | 26/09/2026 | 27/09/2026 | [AWS Study Group - Cleanup](https://000011.awsstudygroup.com/vi/6-cleanup/) |
+| **Mon** | - Review the IAM concepts learned in Week 2.<br>- Learn the basic concepts of Amazon VPC and cloud networking.<br>- Understand CIDR blocks, IPv4 addressing, and VPC architecture. | 21/09/2026 | 22/09/2026 |  |
+| **Tue** | - Create a custom VPC.<br>- Configure Public and Private Subnets.<br>- Learn how Route Tables work within a VPC. | 22/09/2026 | 22/09/2026 | [AWS Study Group - Create VPC](https://docs.aws.amazon.com/vpc/latest/userguide/create-vpc.html) |
+| **Wed** | - Create and configure an Internet Gateway.<br>- Associate Route Tables with Subnets.<br>- Verify Internet connectivity from the Public Subnet. | 22/09/2026 | 23/09/2026 | [AWS Study Group - Create Gateway](https://docs.aws.amazon.com/vpc/latest/userguide/working-with-igw.html) |
+| **Thu** | - Launch an EC2 instance inside the custom VPC.<br>- Configure Security Groups and Network ACLs.<br>- Test SSH connectivity to the EC2 instance. | 23/09/2026 | 25/09/2026 | [AWS Study Group - Launch Instance](https://blog.devgenius.io/launching-an-ec2-in-custom-vpc-2f55d721b89) |
+| **Fri** | - Review the VPC architecture created during the week.<br>- Troubleshoot networking issues if any.<br>- Complete the hands-on lab and summarize the knowledge learned. | 26/09/2026 | 27/09/2026 | [AWS Study Group - Cleanup](https://builder.aws.com/content/3KhQ6DsRL02nfBb3GpHnaa7jTiY/building-my-first-aws-network-a-hands-on-vpc-lab) |
 
 ### Week 2 Achievements:
 * **Mastered VPC Fundamentals:** Grasped the core purpose of Amazon Virtual Private Cloud (VPC) in constructing secure, isolated cloud network environments.
