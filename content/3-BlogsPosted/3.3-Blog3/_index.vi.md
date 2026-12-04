@@ -48,5 +48,5 @@ Bài viết hướng dẫn cách sử dụng **EC2 Image Builder** để tự đ
 <p align="center"><em>Hình 1: Quy trình xử lý hình ảnh tự động của EC2 Image Builder</em></p>
 
 ## Link
-- Truyền phát ứng dụng và máy tính để bàn: [TỰ ĐỘNG HÓA QUÁ TRÌNH TẠO ẢNH HỆ THỐNG TÙY CHỈNH VỚI EC2 IMAGE BUILDER DÀNH CHO AMAZON WORKSPACES](https://aws.amazon.com/vi/blogs/desktop-and-application-streaming/automate-custom-image-builds-with-ec2-image-builder-for-amazon-workspaces/)
+- Truyền phát ứng dụng và máy tính để bàn: [link](https://aws.amazon.com/vi/blogs/desktop-and-application-streaming/automate-custom-image-builds-with-ec2-image-builder-for-amazon-workspaces/)
 
