@@ -21,10 +21,10 @@ pre: " <b> 1.8. </b> "
 
 | Day | Task | Start Date | Completion Date | Reference Material |
 | :---: | :--- | :---: | :---: | :--- |
-| **Mon** | - Review the Serverless Computing concepts learned in the previous week.<br>- Learn the fundamentals of containerization and Docker.<br>- Study the differences between virtual machines and containers. | 02/11/2026 | 03/11/2026 | [AWS Study Group - Introduce](https://000068.awsstudygroup.com/) |
-| **Tue** | - Install Docker and learn basic Docker commands.<br>- Create Docker Images using Dockerfiles.<br>- Practice building and running containers locally. | 03/11/2026 | 04/11/2026 | [AWS Study Group - Install Docker](https://000068.awsstudygroup.com/1-install-docker/) |
-| **Wed** | - Learn about Amazon Elastic Container Registry (Amazon ECR).<br>- Create a private container repository.<br>- Push Docker Images from the local machine to Amazon ECR. | 05/11/2026 | 05/11/2026 | [AWS Study Group - Amazon ECR](https://000068.awsstudygroup.com/2-amazon-ecr/) |
-| **Thu** | - Learn about Amazon Elastic Container Service (Amazon ECS).<br>- Create an ECS Cluster, Task Definition, and Service.<br>- Deploy a containerized application using Amazon ECS. | 06/11/2026 | 06/11/2026 | [AWS Study Group - Amazon ECS](https://000068.awsstudygroup.com/3-amazon-ecs/) |
+| **Mon** | - Review the Serverless Computing concepts learned in the previous week.<br>- Learn the fundamentals of containerization and Docker.<br>- Study the differences between virtual machines and containers. | 02/11/2026 | 03/11/2026 | [AWS Study Group - Introduce](https://aws.amazon.com/what-is/serverless-computing/) |
+| **Tue** | - Install Docker and learn basic Docker commands.<br>- Create Docker Images using Dockerfiles.<br>- Practice building and running containers locally. | 03/11/2026 | 04/11/2026 | [AWS Study Group - Install Docker](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-docker.html) |
+| **Wed** | - Learn about Amazon Elastic Container Registry (Amazon ECR).<br>- Create a private container repository.<br>- Push Docker Images from the local machine to Amazon ECR. | 05/11/2026 | 05/11/2026 | [AWS Study Group - Amazon ECR](https://docs.aws.amazon.com/AmazonECR/latest/userguide/what-is-ecr.html) |
+| **Thu** | - Learn about Amazon Elastic Container Service (Amazon ECS).<br>- Create an ECS Cluster, Task Definition, and Service.<br>- Deploy a containerized application using Amazon ECS. | 06/11/2026 | 06/11/2026 | [AWS Study Group - Amazon ECS](https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html) |
 | **Fri** | - Verify the deployment of the containerized application.<br>- Monitor container status and troubleshoot deployment issues.<br>- Summarize the knowledge learned and complete the Week 11 hands-on exercises. | 07/11/2026 | 08/11/2026 | 
 
 ### Week 8 Achievements:
