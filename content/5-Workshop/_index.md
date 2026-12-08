@@ -1,5 +1,5 @@
 ---
-title:
+title: "Workshop"
 date: 2026-10-28
 weight: 5
 chapter: false
