@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Week 4 Worklog
-
 ### Week 4 Objectives:
 - Master the fundamental concepts of the Amazon Simple Storage Service (Amazon S3) storage service.
 - Gain a clear understanding of core S3 components, including Buckets, Objects, and Storage Classes.
