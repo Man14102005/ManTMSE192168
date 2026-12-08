@@ -14,7 +14,7 @@ Hệ thống **Plant Disease Detection** được nghiên cứu và phát triể
 
 Hệ thống tiếp nhận ảnh chụp lá cây ở định dạng **JPEG** hoặc **PNG** từ điện thoại di động hoặc máy ảnh, phân tích các biểu hiện bệnh học bằng mô hình Deep Learning đã được tinh chỉnh, và trả về danh sách phân loại bệnh được sắp xếp kèm theo độ tin cậy thống kê (confidence score).
 
-![Giao diện Ứng dụng Di động](/ManTMSE192168/images/frontend-mobile.png?width=700px)
+![Giao diện Ứng dụng Di động](/ManTMSE192168/images/frontend-mobile.png?width=400px)
 
 ---
 
@@ -69,7 +69,7 @@ graph TD
 
 Khả năng giải thích là tiêu chuẩn thiết yếu trong chẩn đoán nông nghiệp. Ứng dụng tích hợp công nghệ **Grad-CAM++** để vẽ biểu đồ nhiệt (heatmap), làm nổi bật chính xác các khu vực pixel trên lá mà mạng nơ-ron đã căn cứ vào đó để đưa ra kết luận chẩn đoán.
 
-![Tính năng Grad-CAM++ trên Giao diện Di động](/ManTMSE192168/images/frontend-explain-mobile.png?width=700px)
+![Tính năng Grad-CAM++ trên Giao diện Di động](/ManTMSE192168/images/frontend-explain-mobile.png?width=400px)
 
 #### So sánh Biểu đồ Nhiệt giữa các Kiến trúc
 
