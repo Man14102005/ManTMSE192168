@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.4. </b>"
 ---
 
-# Deployment Strategy
-
 ### 5.4.1 Continuous Delivery Pipeline
 
 The deployment pipeline is anchored by automated continuous integration (CI) workflows executed on **GitHub Actions** (`.github/workflows/ci.yml`). Every commit to the repository triggers:
