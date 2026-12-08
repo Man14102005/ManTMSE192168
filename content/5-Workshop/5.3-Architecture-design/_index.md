@@ -6,7 +6,7 @@ chapter: false
 pre: "<b>5.3. </b>"
 ---
 
-### End-to-End System Architecture
+# End-to-End System Architecture
 
 The **Plant Disease Detection** demonstration connects a machine-learning inference API to a web frontend and supporting AWS services in the **Sydney (`ap-southeast-2`)** region. Its architecture has four main parts: model artifact storage, CI image publishing, a two-container runtime on one EC2 host, and basic monitoring. It demonstrates selected MLOps and cloud engineering practices; it does not provide validated agricultural diagnostics or an automated production release process.
 
