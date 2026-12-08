@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Week 2 Worklog
-
 ### Week 2 Objectives:
 - Understand the fundamentals of Amazon Virtual Private Cloud (VPC).
 - Learn how networking works within the AWS environment.
