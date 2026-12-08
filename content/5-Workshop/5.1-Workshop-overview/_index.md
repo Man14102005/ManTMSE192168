@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.1. </b>"
 ---
 
-# Introduction
-
 ### Introduction to Plant Disease Detection
 
 The **Plant Disease Detection** system is designed to provide rapid, accurate, and explainable identification of tomato crop diseases from field images. By bridging modern computer vision research with cloud engineering on AWS, the project provides farmers, agronomists, and researchers with an intuitive web application capable of running CPU-efficient deep learning inference in real-time.
