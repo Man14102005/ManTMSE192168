@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Week 11 Worklog
-
 ### Week 11 Objectives:
 
 - Learn the fundamentals of Continuous Integration and Continuous Deployment (CI/CD) on AWS.
