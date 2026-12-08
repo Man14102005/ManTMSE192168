@@ -69,7 +69,7 @@ graph TD
 
 A critical requirement in agricultural diagnostics is explainability: agronomists must understand *why* the model made a specific prediction. The application incorporates **Grad-CAM++ (Generalized Gradient-weighted Class Activation Mapping)** to generate heatmaps highlighting the exact pixel regions that contributed most strongly to the predicted disease class.
 
-![Grad-CAM++ Mobile UI](/ManTMSE192168/images/frontend-explain-mobile.png?width=700px)
+![Grad-CAM++ Mobile UI](/ManTMSE192168/images/frontend-explain-mobile.png?width=400px)
 
 #### Visual Comparison Across Architectures
 
@@ -77,9 +77,9 @@ The following visualizations illustrate how different model architectures focus 
 
 | Architecture | Model Role | Heatmap & Overlay Visualization |
 |---|---|---|
-| **MobileNetV3-Small Distilled** | Production Deployment | ![MobileNetV3 Overlay](/ManTMSE192168/images/explain-mobilenetv3_small_100_distilled-overlay.png?width=320px) |
-| **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](/ManTMSE192168/images/explain-convnext_tiny-overlay.png?width=320px) |
-| **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](/ManTMSE192168/images/explain-efficientnet_b0-overlay.png?width=320px) |
+| **MobileNetV3-Small Distilled** | Production Deployment | ![MobileNetV3 Overlay](/ManTMSE192168/images/mobilenetv3.png?width=320px) |
+| **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](/ManTMSE192168/images/convnext.png?width=320px) |
+| **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](/ManTMSE192168/images/efficientnet.png?width=320px) |
 
 ---
 
