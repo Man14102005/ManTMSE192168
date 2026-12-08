@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-# Nhật ký công việc Tuần 9 (Week 9 Worklog)
-
 ### Mục tiêu tuần 9:
 
 - Tìm hiểu các nguyên lý cơ bản về điện toán không máy chủ (Serverless Computing) trên AWS.
