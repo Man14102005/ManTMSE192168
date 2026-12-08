@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-# Week 3 Worklog
-
 ### Week 3 Objectives:
 - Get familiar with the internship program and the learning environment of First Cloud AI Journey.
 - Gain a general understanding of AWS and its core services.
