@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-# Nhật ký công việc Tuần 6 (Week 6 Worklog)
-
 ### Mục tiêu tuần 6:
 - Tìm hiểu các nguyên lý cơ bản về Elastic Load Balancing (ELB) trên AWS.
 - Hiểu vai trò của Amazon EC2 Auto Scaling trong việc cải thiện tính khả dụng và khả năng mở rộng của ứng dụng.
