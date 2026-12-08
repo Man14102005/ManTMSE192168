@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.12 </b> "
 ---
 
-### Mục tiêu tuần 12:
+# Mục tiêu tuần 12:
 
 * Ôn tập và hệ thống hóa các kiến thức cốt lõi về AWS đã học từ Tuần 1 đến Tuần 11.
 * Thực hành triển khai một hệ thống AWS tích hợp bằng cách kết nối nhiều dịch vụ đã học trong kỳ thực tập.
