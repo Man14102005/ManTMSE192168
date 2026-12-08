@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.6. </b>"
 ---
 
-# Operations & Cleanup
-
 ### Daily Operational Routine
 
 In a learning, research, or proof-of-concept environment, continuous 24/7 EC2 execution accumulates unnecessary hourly compute costs. Establish a disciplined routine for pausing and resuming workloads:
