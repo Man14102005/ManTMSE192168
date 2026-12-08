@@ -77,9 +77,9 @@ The following visualizations illustrate how different model architectures focus 
 
 | Architecture | Model Role | Heatmap & Overlay Visualization |
 |---|---|---|
-| **MobileNetV3-Small Distilled** | Production Deployment | ![MobileNetV3 Overlay](/ManTMSE192168/images/mobilenetv3.png?width=320px) |
-| **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](/ManTMSE192168/images/convnext.png?width=320px) |
-| **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](/ManTMSE192168/images/efficientnet.png?width=320px) |
+| **MobileNetV3-Small Distilled** | Production Deployment | ![MobileNetV3 Overlay](/ManTMSE192168/images/mobilenetv3.png?width=220px) |
+| **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](/ManTMSE192168/images/convnext.png?width=220px) |
+| **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](/ManTMSE192168/images/efficientnet.png?width=220px) |
 
 ---
 
