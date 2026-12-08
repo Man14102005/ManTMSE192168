@@ -37,7 +37,7 @@ Bảng dưới đây tổng hợp các yêu cầu cấu hình thực tế đư�
 
 Đảm bảo máy trạm vận hành đã cài đặt **AWS CLI v2** và đăng nhập tài khoản có quyền quản trị cần thiết:
 
-![Cấu hình AWS CLI](/ManTMSE192168/images/aws_cli_configure.png?width=700px)
+![Cấu hình AWS CLI](/ManTMSE192168/images/aws_cli_configure.png?width=400px)
 
 Kiểm tra danh tính đang đăng nhập và đặt khu vực mặc định là Sydney:
 
@@ -102,7 +102,7 @@ Gắn các chính sách phân quyền sau vào IAM Role:
 }
 ```
 
-![Chính sách IAM](/ManTMSE192168/images/iam_audit_role_trust_policy.png?width=700px)
+![Chính sách IAM](/ManTMSE192168/images/iam_audit_role_trust_policy.png?width=400px)
 
 ---
 
