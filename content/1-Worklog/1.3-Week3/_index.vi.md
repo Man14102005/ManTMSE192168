@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-# Nhật ký công việc Tuần 3 (Week 3 Worklog)
-
 ### Mục tiêu tuần 3:
 - Làm quen với chương trình thực tập và môi trường học tập tại First Cloud AI Journey.
 - Nắm bắt tổng quan về AWS và các dịch vụ cốt lõi.mn
