@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-# Nhật ký công việc Tuần 10 (Week 10 Worklog)
-
 ### Mục tiêu tuần 10:
 
 - Tìm hiểu các nguyên lý cơ bản của AWS CloudFormation.
