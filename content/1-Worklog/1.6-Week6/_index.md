@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-# Week 6 Worklog
-
 ### Week 6 Objectives:
 - Learn the fundamentals of Elastic Load Balancing (ELB) on AWS.
 - Understand the role of Amazon EC2 Auto Scaling in improving application availability and scalability.
