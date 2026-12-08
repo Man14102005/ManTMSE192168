@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-# Week 7 Worklog
-
 ### Week 7 Objectives:
 
 - Learn the fundamentals of Amazon CloudWatch and AWS CloudTrail.
