@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.6. </b>"
 ---
 
-# Vận hành & Thu hồi
-
 ### Quy trình Vận hành Tiết kiệm Chi phí Hằng ngày
 
 Trong môi trường học tập, nghiên cứu hoặc thử nghiệm (PoC), việc duy trì máy chủ EC2 hoạt động 24/7 sẽ gây phát sinh chi phí tính theo giờ không cần thiết. Cần xây dựng quy trình tạm dừng và kích hoạt lại hệ thống một cách có kỷ luật:
