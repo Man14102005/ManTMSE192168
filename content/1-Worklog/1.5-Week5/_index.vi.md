@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-# Nhật ký công việc Tuần 5 (Week 5 Worklog)
-
 ### Mục tiêu tuần 5:
 - Nắm vững các khái niệm nền tảng và kiến trúc của Amazon Relational Database Service (Amazon RDS).
 - Khám phá các lợi ích vận hành khi sử dụng các giải pháp cơ sở dữ liệu được quản lý hoàn toàn (fully managed) trong hệ sinh thái AWS.
