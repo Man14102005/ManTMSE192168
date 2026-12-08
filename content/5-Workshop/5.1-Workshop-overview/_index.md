@@ -21,7 +21,7 @@ The application accepts standard **JPEG** or **PNG** leaf photographs taken from
 The underlying neural network is trained to classify images into **11 distinct output classes**, covering common bacterial, fungal, and viral infections in tomato leaves, as well as healthy controls and out-of-distribution inputs:
 
 | Class ID | Disease / Category Name | Pathogen / Condition | Typical Visual Symptoms |
-|---|---|---|---|
+|:---:|:---:|:---:|:---|
 | `0` | **Tomato___Bacterial_spot** | *Xanthomonas campestris* | Small, water-soaked, dark spots with yellow halos |
 | `1` | **Tomato___Early_blight** | *Alternaria solani* | Concentric target-like dark rings surrounded by chlorosis |
 | `2` | **Tomato___Late_blight** | *Phytophthora infestans* | Irregular grayish-green water-soaked lesions on leaves |
@@ -74,7 +74,7 @@ A critical requirement in agricultural diagnostics is explainability: agronomist
 The following visualizations illustrate how different model architectures focus on distinct pathological features of the leaf:
 
 | Architecture | Model Role | Heatmap & Overlay Visualization |
-|---|---|---|
+|:---:|:---:|:---:|
 | **MobileNetV3-Small Distilled** | Production Deployment | ![MobileNetV3 Overlay](/ManTMSE192168/images/mobilenetv3.png?width=220px) |
 | **ConvNeXt-Tiny** | Teacher Baseline | ![ConvNeXt Overlay](/ManTMSE192168/images/convnext.png?width=220px) |
 | **EfficientNet-B0** | Candidate Student | ![EfficientNet Overlay](/ManTMSE192168/images/efficientnet.png?width=220px) |
