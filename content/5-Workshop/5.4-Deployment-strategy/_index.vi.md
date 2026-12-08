@@ -1,6 +1,6 @@
 ---
 title: "Chiến lược Triển khai"
-date: 2026-10-28T10:00:00+07:00
+date: 2026-10-28
 weight: 40
 chapter: false
 pre: "<b>5.4. </b>"
