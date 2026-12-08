@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Nhật ký công việc Tuần 4 (Week 4 Worklog)
-
 ### Mục tiêu tuần 4:
 - Nắm vững các khái niệm cơ bản về dịch vụ lưu trữ Amazon Simple Storage Service (Amazon S3).
 - Hiểu rõ các thành phần cốt lõi của S3, bao gồm Buckets, Objects và Storage Classes.
