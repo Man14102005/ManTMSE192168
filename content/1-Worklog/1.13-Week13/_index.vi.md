@@ -14,7 +14,7 @@ pre: " <b> 1.13. </b> "
 
 ### Các công việc cần thực hiện trong tuần:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :--- |
 | **T2** | - Rà soát chi tiết toàn bộ worklog, tóm tắt blog, sự kiện đã tham gia và phần workshop.<br>- Sửa lỗi thứ tự menu, đường dẫn ảnh và định dạng trong repository báo cáo Hugo. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 | **T3** | - Kiểm tra các commit Git, tiến trình build trên GitHub Actions và hiển thị thực tế trên GitHub Pages.<br>- Tinh chỉnh slide thuyết trình cuối kỳ và các điểm rút ra chính sau thực tập. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
 | **T4** | - Diễn tập thuyết trình tổng kết thực tập và ôn lại các điểm nổi bật về kiến trúc và bài lab.<br>- Kiểm tra sự đồng nhất giữa các mục tiếng Anh và tiếng Việt trong báo cáo. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
