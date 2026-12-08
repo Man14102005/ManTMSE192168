@@ -14,7 +14,7 @@ pre: " <b> 1.12. </b> "
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
-| --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :---: | :--- |
 | **Mon** | - Go over all the AWS topics studied from Week 1 to Week 11.<br>- Look back at the hands-on labs and personal notes completed so far.<br>- Plan out the structure for wrapping up the internship report. | 30/11/2026 | 30/11/2026 | https://cloudjourney.awsstudygroup.com/ |
 | **Tue** | - Review core AWS services used during the program, including EC2, VPC, S3, RDS, IAM, and CloudFormation.<br>- Practice launching a multi-service AWS setup using everything learned in previous weeks. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 | **Wed** | - Double-check that the launched system operates properly across services.<br>- Verify connectivity, permissions, and monitoring settings.<br>- Record any configuration issues found along with how they were resolved. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
