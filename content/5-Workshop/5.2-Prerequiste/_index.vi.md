@@ -6,12 +6,6 @@ chapter: false
 pre: "<b>5.2. </b>"
 ---
 
-# Chuẩn bị & Cài đặt
-
-Trước khi triển khai ứng dụng Nhận diện Bệnh lá Cây trồng lên Amazon Web Services, cần chuẩn bị đầy đủ tài khoản AWS, quyền hạn IAM, cấu hình mạng VPC và cài đặt các công cụ cần thiết.
-
----
-
 ### Ma trận Điều kiện & Yêu cầu Kỹ thuật
 
 Bảng dưới đây tổng hợp các yêu cầu cấu hình thực tế được ghi nhận trong quá trình triển khai:
