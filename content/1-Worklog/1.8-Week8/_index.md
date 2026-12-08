@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-# Week 8 Worklog
-
 ### Week 8 Objectives:
 
 - Learn the fundamentals of containerization and Docker.
