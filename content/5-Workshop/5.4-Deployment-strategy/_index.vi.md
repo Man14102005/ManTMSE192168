@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.4. </b>"
 ---
 
-# Chiến lược Triển khai
-
 ### 5.4.1 Quy trình Triển khai Tự động (Continuous Delivery)
 
 Hệ thống triển khai được xây dựng dựa trên luồng tự động hóa tích hợp liên tục (CI) với **GitHub Actions** (`.github/workflows/ci.yml`). Mỗi khi có commit mới vào kho mã nguồn:
