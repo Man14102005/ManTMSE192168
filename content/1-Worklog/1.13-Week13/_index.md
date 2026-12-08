@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.13. </b> "
 ---
 
-### Week 13 Objectives
+### Week 13 Objectives:
 
 * Finalize the internship report, documentation, and presentation materials for the program wrap-up.
 * Verify all published pages, navigation order, diagrams, and image rendering on the report website.
