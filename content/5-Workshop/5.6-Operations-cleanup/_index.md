@@ -51,20 +51,22 @@ sudo docker start plant-disease-frontend
 
 ---
 
-### Complete Teardown & Resource Deletion Checklist
+### Remove Demo Resources and Review Remaining Costs
 
-At the conclusion of the workshop or project lifecycle, execute the following teardown procedure to ensure zero residual billing across your AWS account:
+At the end of the workshop, remove resources created specifically for this demo, then review the AWS Billing console for remaining charges. This checklist does not delete unrelated account resources or guarantee that the account's total bill will be zero.
 
 ```mermaid
-flowchart TD
-    Step1["1. Terminate EC2 Instance<br/>(Automatically deletes attached root EBS volume)"]
-    Step2["2. Delete EBS Snapshots & Unattached Volumes"]
-    Step3["3. Delete CloudWatch Log Groups<br/>(/plant-disease/backend, /plant-disease/frontend)"]
-    Step4["4. Delete CloudWatch Alarm & SNS Topic<br/>(PlantDisease-HighMemoryUtilization)"]
-    Step5["5. Empty and Delete S3 Bucket Artifacts<br/>(mobilenet-distilled-v1/)"]
-    Step6["6. Release Elastic IP Address (if assigned)"]
+graph TD
+    Step1["1. Terminate the demo EC2 instance"]
+    Step2["2. Delete CloudWatch log groups and dashboard"]
+    Step3["3. Empty and delete the dedicated model bucket"]
+    Step4["4. Release the demo Elastic IP, if allocated"]
+    Step5["5. Review leftover volumes, snapshots, and billable resources"]
     
-    Step1 --> Step2 --> Step3 --> Step4 --> Step5 --> Step6
+    Step1 --> Step2
+    Step2 --> Step3
+    Step3 --> Step4
+    Step4 --> Step5
 ```
 
 #### Step-by-Step Deletion Commands:
