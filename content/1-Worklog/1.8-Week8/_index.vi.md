@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-# Nhật ký công việc Tuần 8 (Week 8 Worklog)
-
 ### Mục tiêu tuần 8:
 
 - Tìm hiểu các nguyên lý cơ bản về đóng gói ứng dụng (containerization) và Docker.
