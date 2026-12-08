@@ -126,23 +126,3 @@ aws cloudwatch put-metric-alarm \
 > **Controlled Testing:** To verify email dispatch without artificially exhausting system memory, temporarily lower the alarm threshold to `0%` (`--threshold 0`). Confirm that CloudWatch transitions to the `ALARM` state and an email arrives in your inbox. Once confirmed, restore the threshold to `85%` and verify the alarm returns to `OK`.
 
 ---
-
-### 5.5.3 Security Hardening & Least Privilege
-
-The architecture adheres strictly to AWS Well-Architected security best practices:
-```mermaid
-flowchart TD
-    subgraph Security_Best_Practices ["Security Controls Applied"]
-        P1["S3 Private Bucket: Block All Public Access enabled"]
-        P2["IAM Instance Profile: No hardcoded credentials"]
-        P3["Security Group: Ingress locked to operator /32"]
-        P4["Container Isolation: Read-Only volume mounts"]
-        P5["Non-Root Execution: User nextjs & appuser"]
-    end
-```
-1. **Private S3 Bucket:** S3 Block Public Access is completely enabled. Model weights are accessible solely by authenticated requests bearing the EC2 instance's assumed IAM role.
-2. **Elimination of Long-Lived Credentials:** No access keys, secret keys, or private SSH keys are stored in source control or on the server file system.
-3. **Read-Only Container Mounts:** The model weights directory `/app/artifacts` is mounted into the container with the `:ro` flag, ensuring the inference engine cannot mutate model checkpoints.
-4. **Non-Root Execution:** The production container images create and execute under dedicated low-privilege system accounts (`nextjs` UID 1001 for frontend, `appuser` for backend).
-
-![Automated Test Verification](/images/5-Workshop/5.5-Quality-assurance/pytest_output.png?width=700px)
