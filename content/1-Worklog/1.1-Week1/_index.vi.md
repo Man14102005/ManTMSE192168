@@ -6,9 +6,6 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-
-# Nhật ký công việc Tuần 1 (Week 1 Worklog)
-
 ### Mục tiêu Tuần 1:
 - Hiểu vai trò của AWS Identity and Access Management (IAM) trong việc quản lý người dùng và quyền truy cập.
 - Tìm hiểu các thành phần cốt lõi của IAM, bao gồm Users (Người dùng), Groups (Nhóm), Roles (Vai trò) và Policies (Chính sách).
