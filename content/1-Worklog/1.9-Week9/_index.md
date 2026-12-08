@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.9. </b> "
 ---
 
-# Week 9 Worklog
-
 ### Week 9 Objectives:
 
 - Learn the fundamentals of Serverless Computing on AWS.
