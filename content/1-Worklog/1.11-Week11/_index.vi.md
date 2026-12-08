@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Mục tiêu tuần 11:
+# Nhật ký tuần 11 (Worklog Week 11):
 
 - Tìm hiểu các nguyên lý cơ bản về Tích hợp liên tục và Triển khai liên tục (CI/CD) trên AWS.
 - Làm quen với các dịch vụ AWS CodeCommit, CodeBuild, CodeDeploy và CodePipeline.
