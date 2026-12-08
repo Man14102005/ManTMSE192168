@@ -5,7 +5,7 @@ weight: 13
 chapter: false
 pre: " <b> 1.13. </b> "
 ---
-# Week 13 Worklog:
+
 ### Week 13 Objectives
 
 * Finalize the internship report, documentation, and presentation materials for the program wrap-up.
