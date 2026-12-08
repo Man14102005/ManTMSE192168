@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-# Week 5 Worklog
-
 ### Week 5 Objectives:
 - Grasp the foundational concepts and architecture of Amazon Relational Database Service (Amazon RDS).
 - Explore the operational advantages of utilizing fully managed database solutions within the AWS ecosystem.
