@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
-
 ###  [Blog 1 - AUTOMATE MEDICAL CODING WITH STEP FUNCTIONSA AND AMAZON BEDROCK AGENTCORE](3.1-Blog1/)
 This blog demonstrates how to automate clinical medical coding by combining deterministic orchestration via **AWS Step Functions** with bounded AI reasoning using **Amazon Bedrock AgentCore**. It implements a cost-effective, safety-first workflow that prioritizes exact lookups and safety block-lists, only escalating ambiguous clinical terms to an AI agent for semantic evaluation while keeping all final routing decisions auditable and human-supervised.
 
