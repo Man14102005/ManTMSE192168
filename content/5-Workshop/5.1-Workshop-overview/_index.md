@@ -43,10 +43,10 @@ The underlying neural network is trained to classify images into **11 distinct o
 
 ### Machine Learning Architecture: Knowledge Distillation
 
-To balance high predictive accuracy with cost-effective cloud hosting on resource-constrained AWS EC2 CPU instances, the research compared several model architectures and adopted **Knowledge Distillation**:
+The research compared several model architectures and includes a **Knowledge Distillation** experiment. This technique transfers information from a larger teacher model to a smaller student, but it does not guarantee better predictive performance:
 
 ```mermaid
-flowchart TD
+graph TD
     Teacher["Teacher Model: ConvNeXt-Tiny<br/>(Heavyweight, High Capacity ~114 MiB)"]
     Student["Student Model: MobileNetV3-Small<br/>(Lightweight, CPU-Optimized ~6 MiB)"]
     
@@ -61,7 +61,7 @@ flowchart TD
 
 - **Teacher Architecture (ConvNeXt-Tiny):** Modern convolutional network with inverted bottlenecks, large 7x7 receptive fields, and superior feature extraction capabilities.
 - **Student Architecture (MobileNetV3-Small):** Hardware-aware network search architecture utilizing hard-swish non-linearities and depthwise separable convolutions, optimized specifically for low-latency CPU execution.
-- **Outcome:** The distilled MobileNetV3 model retained over 96% of the teacher's classification capability while reducing model size by over **94%** (down to ~6 MiB) and achieving a lightning-fast single-request CPU inference latency of **29.23 ms**.
+- **Recorded demo model:** The distilled MobileNetV3 checkpoint is approximately **6 MiB**. A single recorded CPU request took **29.23 ms** for model inference; this is not a throughput or end-to-end latency result. Model quality varies across evaluation datasets, so this benchmark does not establish field reliability.
 
 ---
 
