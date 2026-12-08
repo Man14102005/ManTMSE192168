@@ -1,6 +1,6 @@
 ---
 title: "Testing & Quality"
-date: 2026-10-28T10:00:00+07:00
+date: 2026-10-28
 weight: 50
 chapter: false
 pre: "<b>5.5. </b>"
