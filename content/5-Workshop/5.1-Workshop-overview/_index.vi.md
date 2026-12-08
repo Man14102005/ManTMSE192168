@@ -5,9 +5,6 @@ weight: 10
 chapter: false
 pre: "<b>5.1. </b>"
 ---
-
-# Giới thiệu
-
 ### Giới thiệu Dự án Phân loại Bệnh lá Cây trồng
 
 Hệ thống **Plant Disease Detection** được nghiên cứu và phát triển nhằm mang lại giải pháp nhận diện nhanh chóng, chính xác và có khả năng giải thích trực quan các loại bệnh thường gặp trên cây cà chua. Bằng cách kết hợp nghiên cứu thị giác máy tính hiện đại với kỹ thuật hạ tầng đám mây trên AWS, dự án mang đến cho nhà nông, kỹ sư nông nghiệp và chuyên gia một ứng dụng web trực quan có khả năng suy luận AI theo thời gian thực ngay trên vi xử lý CPU thông thường.
