@@ -6,12 +6,6 @@ chapter: false
 pre: "<b>5.2. </b>"
 ---
 
-# Prerequisites & Setup
-
-Before launching the Plant Disease Detection application on Amazon Web Services, verify the following account permissions, compute infrastructure, and security settings.
-
----
-
 ### Prerequisites & Dependency Matrix
 
 The table below summarizes the exact configuration requirements recorded during the deployment:
