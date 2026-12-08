@@ -5,7 +5,6 @@ weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
-# Week 12 Worklog
 
 ### Week 12 Objectives
 * Review and consolidate the core AWS knowledge gained from Week 1 to Week 11.
