@@ -118,4 +118,4 @@ The table below documents the empirical test results recorded on the Sydney EC2 
 
 The test fixture image utilized for validation (`tomato-leaf.jpg`):
 
-![Tomato Leaf Test Fixture](/ManTMSE192168/images/plant-disease/tomato-leaf.jpg?width=300px)
+![Tomato Leaf Test Fixture](/ManTMSE192168/images/tomato-leaf.jpg?width=300px)
