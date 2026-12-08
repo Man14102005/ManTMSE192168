@@ -114,7 +114,7 @@ The table below documents the empirical test results recorded on the Sydney EC2 
 | **Top Predicted Class** | Sample fixture | **`Tomato___Bacterial_spot`** with confidence **0.7058** | **PASSED** |
 | **Cross-Device UI** | Desktop & Mobile | Full responsive rendering and interactive UI confirmed | **PASSED** |
 
-![Live Inference API Verification](/ManTMSE192168/images/inference-live-fixed.png?width=750px)
+![Live Inference API Verification](/ManTMSE192168/images/inference-live-fixed.png?width=400px)
 
 The test fixture image utilized for validation (`tomato-leaf.jpg`):
 
