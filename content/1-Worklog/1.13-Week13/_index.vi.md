@@ -13,13 +13,13 @@ pre: " <b> 1.13. </b> "
 * Hoàn thành kỳ thực tập 13 tuần và tổng kết các bài học chuyên môn cũng như kỹ năng đạt được.
 
 ### Các công việc cần thực hiện trong tuần:
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 2 | - Rà soát chi tiết toàn bộ worklog, tóm tắt blog, sự kiện đã tham gia và phần workshop.<br>- Sửa lỗi thứ tự menu, đường dẫn ảnh và định dạng trong repository báo cáo Hugo. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | - Kiểm tra các commit Git, tiến trình build trên GitHub Actions và hiển thị thực tế trên GitHub Pages.<br>- Tinh chỉnh slide thuyết trình cuối kỳ và các điểm rút ra chính sau thực tập. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
-| 4 | - Diễn tập thuyết trình tổng kết thực tập và ôn lại các điểm nổi bật về kiến trúc và bài lab.<br>- Kiểm tra sự đồng nhất giữa các mục tiếng Anh và tiếng Việt trong báo cáo. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 5 | - Kiểm tra tổng thể từ đầu đến cuối website báo cáo đã xuất bản và các tài liệu đi kèm.<br>- Cập nhật các chỉnh sửa cuối cùng theo góp ý của mentor và bạn cùng nhóm. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 6 | - Hoàn tất toàn bộ đầu việc thực tập, nộp tài liệu cuối cùng và kết thúc chương trình.<br>- Tổng kết kỹ năng đã tích lũy và định hướng mục tiêu tiếp theo cho chứng chỉ AWS cùng các dự án cloud và AI. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **T2** | - Rà soát chi tiết toàn bộ worklog, tóm tắt blog, sự kiện đã tham gia và phần workshop.<br>- Sửa lỗi thứ tự menu, đường dẫn ảnh và định dạng trong repository báo cáo Hugo. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **T3** | - Kiểm tra các commit Git, tiến trình build trên GitHub Actions và hiển thị thực tế trên GitHub Pages.<br>- Tinh chỉnh slide thuyết trình cuối kỳ và các điểm rút ra chính sau thực tập. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| **T4** | - Diễn tập thuyết trình tổng kết thực tập và ôn lại các điểm nổi bật về kiến trúc và bài lab.<br>- Kiểm tra sự đồng nhất giữa các mục tiếng Anh và tiếng Việt trong báo cáo. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **T5** | - Kiểm tra tổng thể từ đầu đến cuối website báo cáo đã xuất bản và các tài liệu đi kèm.<br>- Cập nhật các chỉnh sửa cuối cùng theo góp ý của mentor và bạn cùng nhóm. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **T6** | - Hoàn tất toàn bộ đầu việc thực tập, nộp tài liệu cuối cùng và kết thúc chương trình.<br>- Tổng kết kỹ năng đã tích lũy và định hướng mục tiêu tiếp theo cho chứng chỉ AWS cùng các dự án cloud và AI. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Kết quả đạt được trong Tuần 13:
 
