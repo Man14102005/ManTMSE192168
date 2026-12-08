@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
-
 My internship at **First Cloud AI Journey (FCAJ)** from **September 14 to December 14, 2026**, marked a **transformative shift** from academic theory to **hands-on engineering**, where I refused to be a passive learner and instead immersed myself in **real-world AWS deployments**, **infrastructure optimization**, and **structured Git collaboration**. Grappling with practical cloud challenges pushed me to develop a **disciplined problem-solving mindset**, master **autonomous technical research**, and articulate complex architectural concepts through thorough **technical blogging and documentation**. What truly set my experience apart was my **commitment to ownership and collaboration**: I treated every assignment not merely as a checklist item to finish, but as an opportunity to deliver **resilient, production-ready solutions**, actively engaging with my team and cultivating the **confidence and adaptability** needed to thrive in any fast-paced engineering environment.  
 
 In terms of work ethic, I always strived to complete tasks well, complied with workplace regulations, and actively engaged with colleagues to improve work efficiency.
