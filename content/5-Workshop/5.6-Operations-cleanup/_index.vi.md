@@ -51,20 +51,22 @@ sudo docker start plant-disease-frontend
 
 ---
 
-### Quy trình Thu hồi Hoàn toàn Tài nguyên Đám mây
+### Xóa Tài nguyên Demo và Rà soát Chi phí Còn lại
 
-Khi kết thúc khóa thực tập hoặc hoàn thành báo cáo workshop, thực hiện quy trình giải phóng hoàn toàn hạ tầng để đưa chi phí tài nguyên phát sinh về mức 0:
+Khi kết thúc workshop, xóa các tài nguyên được tạo riêng cho bản demo, sau đó kiểm tra AWS Billing để xem còn phát sinh phí hay không. Checklist này không xóa tài nguyên khác trong tài khoản và không bảo đảm tổng hóa đơn của tài khoản bằng 0.
 
 ```mermaid
-flowchart TD
-    Step1["1. Hủy máy ảo EC2 (Terminate)<br/>(Tự động xóa ổ đĩa root EBS gắn kèm)"]
-    Step2["2. Xóa các bản Snapshot EBS và ổ đĩa phụ còn sót"]
-    Step3["3. Xóa các nhóm CloudWatch Log Groups<br/>(/plant-disease/backend, /plant-disease/frontend)"]
-    Step4["4. Xóa CloudWatch Alarm và Topic SNS<br/>(PlantDisease-HighMemoryUtilization)"]
-    Step5["5. Làm rỗng và xóa Bucket Amazon S3<br/>(mobilenet-distilled-v1/)"]
-    Step6["6. Hủy giải phóng địa chỉ Elastic IP (nếu có cấp)"]
+graph TD
+    Step1["1. Terminate máy EC2 của bản demo"]
+    Step2["2. Xóa Log Group và dashboard CloudWatch"]
+    Step3["3. Làm rỗng và xóa bucket model riêng cho dự án"]
+    Step4["4. Giải phóng Elastic IP của demo nếu có"]
+    Step5["5. Kiểm tra volume, snapshot và tài nguyên còn tính phí"]
     
-    Step1 --> Step2 --> Step3 --> Step4 --> Step5 --> Step6
+    Step1 --> Step2
+    Step2 --> Step3
+    Step3 --> Step4
+    Step4 --> Step5
 ```
 
 #### Các Lệnh Dọn dẹp Tài nguyên Thực tế:
