@@ -5,7 +5,6 @@ weight: 12
 chapter: false
 pre: " <b> 1.12 </b> "
 ---
-# Nhật ký công việc tuần 12 (Week 12 Worklog)
 
 ### Mục tiêu tuần 12:
 * Ôn tập và hệ thống hóa các kiến thức cốt lõi về AWS đã học từ Tuần 1 đến Tuần 11.
