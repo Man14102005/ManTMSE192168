@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-# Week 10 Worklog
-
 ### Week 10 Objectives:
 
 - Learn the fundamentals of AWS CloudFormation.
