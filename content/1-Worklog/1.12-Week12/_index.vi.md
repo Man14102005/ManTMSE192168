@@ -5,9 +5,9 @@ weight: 12
 chapter: false
 pre: " <b> 1.12 </b> "
 ---
+# Nhật ký công việc tuần 12 (Week 12 Worklog)
 
-# Mục tiêu tuần 12:
-
+### Mục tiêu tuần 12:
 * Ôn tập và hệ thống hóa các kiến thức cốt lõi về AWS đã học từ Tuần 1 đến Tuần 11.
 * Thực hành triển khai một hệ thống AWS tích hợp bằng cách kết nối nhiều dịch vụ đã học trong kỳ thực tập.
 * Sắp xếp lại ghi chú bài lab thực hành, ảnh chụp màn hình và tài liệu workshop cho báo cáo thực tập.
