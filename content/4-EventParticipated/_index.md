@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
-
 Throughout my internship, I engaged in three distinct events that delivered immense practical insights, networking avenues, and meaningful experiences. These initiatives significantly deepened my technical expertise in Cloud Computing and Artificial Intelligence while fostering valuable connections with industry experts and the broader AWS community.
 
 ### [Event 1](4.1-Event1/)  
