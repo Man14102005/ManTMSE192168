@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-# Nhật ký công việc Tuần 7 (Week 7 Worklog)
-
 ### Mục tiêu tuần 7:
 
 - Tìm hiểu các nguyên lý cơ bản về Amazon CloudWatch và AWS CloudTrail.
