@@ -6,12 +6,6 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
-
 ###  [Blog 1 - AUTOMATE MEDICAL CODING WITH STEP FUNCTIONSA AND AMAZON BEDROCK AGENTCORE](3.1-Blog1/)
 Bài blog này trình bày cách tự động hóa quy trình mã hóa thuật ngữ y khoa lâm sàng bằng cách kết hợp điều phối luồng xử lý xác định qua **AWS Step Functions** với khả năng suy luận AI có giới hạn từ **Amazon Bedrock AgentCore**. Giải pháp triển khai một quy trình tối ưu chi phí và đặt an toàn lên hàng đầu: ưu tiên tra cứu chính xác cùng danh sách chặn an toàn, chỉ chuyển tiếp những thuật ngữ lâm sàng mơ hồ đến AI agent để đánh giá ngữ nghĩa, đồng thời đảm bảo mọi quyết định định tuyến cuối cùng đều có thể kiểm toán và chịu sự giám sát của con người.
 
