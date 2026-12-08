@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.5. </b>"
 ---
 
-# Kiểm thử & Chất lượng
-
 ### 5.5.1 Thu thập Nhật ký Container & Metrics Hệ thống
 
 Hệ thống giám sát vận hành được xây dựng trên nền tảng **Amazon CloudWatch Logs** và **Amazon CloudWatch Agent**:
