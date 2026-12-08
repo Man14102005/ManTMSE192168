@@ -6,8 +6,6 @@ chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Nhật ký công việc Tuần 2 (Week 2 Worklog)
-
 ### Mục tiêu Tuần 2:
 - Nắm vững các khái niệm cơ bản về Amazon Virtual Private Cloud (VPC).
 - Tìm hiểu cách thức hoạt động của mạng trong môi trường AWS.
