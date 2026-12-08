@@ -5,7 +5,7 @@ weight: 13
 chapter: false
 pre: " <b> 1.13. </b> "
 ---
-
+# Nhật ký công việc tuần 13 (Week 13 Worklog)
 ### Mục tiêu Tuần 13:
 
 * Hoàn thiện báo cáo thực tập, tài liệu kỹ thuật và slide thuyết trình cho giai đoạn tổng kết chương trình.
