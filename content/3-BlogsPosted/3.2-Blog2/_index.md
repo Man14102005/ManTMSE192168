@@ -5,9 +5,6 @@ weight: 1
 chapter: false
 pre: " <b> 3.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
 # AWS OPS AGENT: THE NEXT EVOLUTION OF AWS DEVOPS AGENT
 
