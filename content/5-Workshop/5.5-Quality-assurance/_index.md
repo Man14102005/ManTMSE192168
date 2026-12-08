@@ -6,8 +6,6 @@ chapter: false
 pre: "<b>5.5. </b>"
 ---
 
-# Testing & Quality
-
 ### 5.5.1 Container Logging & Host Metrics Collection
 
 Production observabilty relies on **Amazon CloudWatch Logs** and the **Amazon CloudWatch Agent**:
