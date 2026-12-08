@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 ## Nhật ký công việc này ghi lại hành trình thực tập kéo dài 12 tuần của tôi trong chương trình First Cloud Journey (FCAJ). Trong suốt ba tháng đó, tôi đã đi từ việc tìm hiểu các kiến ​​thức nền tảng về điện toán đám mây AWS và mạng máy tính, tiến tới xây dựng các kiến ​​trúc không máy chủ (serverless), kiến ​​trúc dựa trên container và tích hợp trí tuệ nhân tạo (AI), để rồi hoàn thành dự án cuối khóa cùng các bài viết chuyên môn trên blog kỹ thuật: ##
 
 **Tuần 1:** [Giới thiệu về AWS và AWS Identity and Access Management (IAM)](1.1-week1/)
