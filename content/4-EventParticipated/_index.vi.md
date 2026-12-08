@@ -6,10 +6,6 @@ chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 Trong suốt kỳ thực tập, tôi đã tham gia ba sự kiện riêng biệt, mang lại những hiểu biết thực tiễn sâu sắc, cơ hội mở rộng mạng lưới quan hệ và những trải nghiệm đầy ý nghĩa. Các hoạt động này không chỉ giúp tôi củng cố chuyên môn kỹ thuật trong lĩnh vực Điện toán đám mây và Trí tuệ nhân tạo, mà còn tạo điều kiện để tôi kết nối với các chuyên gia đầu ngành cùng cộng đồng AWS rộng lớn hơn.
 
 ### [Event 1](/images/4.1-Event1/)
