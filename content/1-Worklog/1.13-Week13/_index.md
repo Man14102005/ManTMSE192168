@@ -14,12 +14,12 @@ pre: " <b> 1.13. </b> "
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
-| --- | --- | --- | --- | --- |
-| 2 | - Do a detailed review of all worklogs, blog summaries, events, and workshop sections.<br>- Fix navigation ordering, image paths, and formatting issues in the Hugo report repository. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 3 | - Verify Git commits, GitHub Actions builds, and live rendering on GitHub Pages.<br>- Refine the final presentation slides and key takeaways from the internship. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
-| 4 | - Rehearse the final internship presentation and review architecture and lab highlights.<br>- Check consistency between English and Vietnamese sections across the report. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 5 | - Conduct a final end-to-end check of the internship report and supporting deliverables.<br>- Apply final refinements based on mentor and peer feedback. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| 6 | - Wrap up all internship deliverables, submit final documentation, and complete the program.<br>- Review skills gained and outline next goals for AWS certifications and cloud/AI projects. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| :---: | :---: | :---: | :---: | :--- |
+| **Mon** | - Do a detailed review of all worklogs, blog summaries, events, and workshop sections.<br>- Fix navigation ordering, image paths, and formatting issues in the Hugo report repository. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Tue** | - Verify Git commits, GitHub Actions builds, and live rendering on GitHub Pages.<br>- Refine the final presentation slides and key takeaways from the internship. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| **Wed** | - Rehearse the final internship presentation and review architecture and lab highlights.<br>- Check consistency between English and Vietnamese sections across the report. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Thu** | - Conduct a final end-to-end check of the internship report and supporting deliverables.<br>- Apply final refinements based on mentor and peer feedback. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| ***Fri** | - Wrap up all internship deliverables, submit final documentation, and complete the program.<br>- Review skills gained and outline next goals for AWS certifications and cloud/AI projects. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Week 13 Achievements:
 
