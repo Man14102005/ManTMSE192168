@@ -10,6 +10,7 @@ pre: " <b> 1.12 </b> "
 * Ôn tập và hệ thống hóa các kiến thức cốt lõi về AWS đã học từ Tuần 1 đến Tuần 11.
 * Thực hành triển khai một hệ thống AWS tích hợp bằng cách kết nối nhiều dịch vụ đã học trong kỳ thực tập.
 * Sắp xếp lại ghi chú bài lab thực hành, ảnh chụp màn hình và tài liệu workshop cho báo cáo thực tập.
+* Đánh giá những tính năng của hệ thống AWS được tích hợp.
 
 ### Các công việc cần triển khai trong tuần này:
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
@@ -18,7 +19,7 @@ pre: " <b> 1.12 </b> "
 | **T3** | - Ôn lại các dịch vụ AWS cốt lõi đã sử dụng trong chương trình, gồm EC2, VPC, S3, RDS, IAM và CloudFormation.<br>- Thực hành triển khai một hệ thống AWS đa dịch vụ dựa trên kiến thức các tuần trước. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 | **T4** | - Kiểm tra kỹ xem hệ thống đã triển khai hoạt động ổn định giữa các dịch vụ chưa.<br>- Xác minh kết nối mạng, quyền truy cập và cấu hình giám sát.<br>- Ghi lại các lỗi cấu hình gặp phải cùng cách khắc phục. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
 | **T5** | - Cập nhật worklog hằng tuần, tóm tắt workshop và các bài blog trong báo cáo thực tập.<br>- Thu thập và sắp xếp ảnh chụp màn hình, sơ đồ kiến trúc và kết quả bài lab. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| **T6** | - Rà soát tiến độ các phần trong báo cáo và chuẩn bị bản nháp slide thuyết trình.<br>- Xác định các đầu mục còn lại cần hoàn tất trong tuần cuối của kỳ thực tập. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **T6** | - Rà soát tiến độ các phần trong báo cáo và chuẩn bị bản nháp slide thuyết trình.<br>- Xác định các đầu mục còn lại cần hoàn tất trong tuần cuối của kỳ thực tập.<br>- Đánh giá hệ thống và những tính năng có trong dự án. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 
 ### Kết quả đạt được tuần 12:
