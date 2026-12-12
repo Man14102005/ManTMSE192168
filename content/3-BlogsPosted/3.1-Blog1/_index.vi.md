@@ -51,8 +51,8 @@ Bài viết này minh họa cách nền tảng **Deltatre VESPER** tích hợp *
 - Giữ khâu khởi tạo phiên và các tham số nhạy cảm ở phía máy chủ—trong khi giao việc thu thập tín hiệu hiển thị thời gian thực cho client—mang lại cho nhà phát hành cả quyền kiểm soát vận hành lẫn sự tin cậy đạt chuẩn từ nhà quảng cáo.
 
 ## Hình ảnh
-![Kiến trúc giải pháp quy trình mã hóa y tế](/ManTMSE192168/images/blog1.png)
-<p align="center"><em>Hình 1: Kiến trúc nền tảng Deltatre VESPER.</em></p>
+![Kiến trúc nền tảng Deltatre VESPER](/ManTMSE192168/images/blog1.png)
+<p align="center"><em>Hình 1: Kiến trúc nền tảng Deltatre VESPER</em></p>
 
 ## Link ##
 - AWS for M&E Blog: [Deltatre triển khai tiêu chuẩn IAB Open Measurement cùng với AWS Elemental MediaTailor và bộ công cụ phát triển phần mềm (SDK) phía khách hàng của Datazoom, giúp tăng cường khả năng đo lường quảng cáo đối với phương thức chèn quảng cáo phía máy chủ (server-side ad insertion).](https://aws.amazon.com/vi/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/)
