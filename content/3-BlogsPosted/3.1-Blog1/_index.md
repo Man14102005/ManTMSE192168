@@ -51,7 +51,7 @@ This blog demonstrates how **Deltatre’s VESPER** platform integrates **AWS Ele
 - Keeping session initialization and sensitive parameters on the server—while delegating real-time viewability signals to the client—gives publishers both operational control and advertiser-grade trust.
 
 ## Image
-![Medical coding workflow solution architecture](/ManTMSE192168/images/L1.png)
+![Medical coding workflow solution architecture](/ManTMSE192168/images/blog1.png)
 <p align="center"><em>Figure 1: Medical coding workflow solution architecture.</em></p>
 
 ## Link ##
