@@ -55,4 +55,4 @@ This blog demonstrates how **Deltatre’s VESPER** platform integrates **AWS Ele
 <p align="center"><em>Figure 1: Deltatre VESPER platform architecture.</em></p>
 
 ## Link ##
-- AWS for M&E Blog: [Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion](\https://aws.amazon.com/vi/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/)
+- AWS for M&E Blog: [Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion](https://aws.amazon.com/vi/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/)
