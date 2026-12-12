@@ -6,61 +6,53 @@ chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# AUTOMATE MEDICAL CODING WITH STEP FUNCTIONSA AND AMAZON BEDROCK AGENTCORE
+# DELTATRE IMPLEMENTS IAB OPEN MEASUREMENT WITH AWS ELEMENTAL MEDIATAILOR AND DATAZOOM CLIENT SDK ENHANCING AD MEASUREMENT FOR SERVER-SIDE AD INSERTION
 
 ## Overview ##
-This blog demonstrates how to automate clinical medical coding by combining deterministic orchestration via **AWS Step Functions** with bounded AI reasoning using **Amazon Bedrock AgentCore**. It implements a cost-effective, safety-first workflow that prioritizes exact lookups and safety block-lists, only escalating ambiguous clinical terms to an AI agent for semantic evaluation while keeping all final routing decisions auditable and human-supervised.
+This blog demonstrates how **Deltatre’s VESPER** platform integrates **AWS Elemental MediaTailor** with **Datazoom’s collector SDK** to bring **IAB Open Measurement (OM SDK)** ad viewability and invalid-traffic measurement to **server-side ad insertion (SSAI)** streaming workflows. It enables publishers to verify **MRC** and **GroupM** viewability standards and unlock higher **CPM** rates without pursuing per-platform **OM SDK** certification or exposing sensitive session parameters to client devices.
 
 ## Research Process ## 
-* **Domain Problem Identification:** Investigated the critical challenges in clinical trial data processing, where converting free-text verbatims into controlled medical dictionaries (**MedDRA**/**WHODrug**) is safety-critical yet burdened by tedious, repetitive manual reviews.
+- **Domain Problem Identification:** Investigated the measurement blind spot in **SSAI** streaming architectures, where server-side ad stitching prevents client players from loading ad creatives directly and makes verifying viewability, completion, and traffic legitimacy difficult.
 
-* **AI Risk & Feasibility Assessment:** Evaluated the risks of unconstrained LLMs, identifying pitfalls such as non-deterministic execution paths, high token costs, and difficulties in generating reproducible audit trails for regulatory compliance.
+- **Viewability & Certification Assessment:** Analyzed **MRC** (50% pixels for 2 continuous seconds) and **GroupM** (100% pixels for half duration with audio on) viewability requirements alongside the recurring engineering and annual renewal costs of maintaining **IAB OM SDK** certification across streaming platforms.
 
-* **Architectural Framing:** Formulated the **"cheapest-first, deterministic-first"** paradigm:
-  * Enforcing a clear separation of concerns where **Step Functions** owns the sequence and approval gates, while the **AI Agent** acts strictly within a single, bounded step.
-  * Leveraging **Amazon Aurora PostgreSQL Serverless v2** with **pgvector** to consolidate relational dictionary reference data and semantic embeddings into a single store.
+- **Architectural Framing:** Formulated a centralized, two-URL integration model for **Deltatre VESPER**:
+  - Using server-side session initialization with **AWS Elemental MediaTailor** (`playerParams`, `manifestParams`, and `reportingMode: "client"`) to separate stream playback (`manifestUrl`) from client-side ad tracking (`trackingUrl`).
+  - Delegating **IAB OM SDK** session lifecycle and beacon firing to **Datazoom’s collector SDK** while keeping **CDN** tokens, **ADS** credentials, and targeting logic under backend control.
 
 ## Main Topics Covered ##
-* **Deterministic Orchestration vs. Bounded Reasoning:** Establishing clear boundaries between a predictable state machine and probabilistic LLM reasoning.
+- **Two-URL SSAI Measurement Workflow:** Separating **HLS**/**DASH** manifest stitching (`manifestUrl`) from periodic client polling of ad metadata and playback beacons (`trackingUrl`).
 
-* **Tiered Escalation Pipeline:**
-  * **Safety Block-list:** Immediate interception of broad or dangerous terms (e.g., *"HAEMORRHAGE"*) without running models.
-  * **Exact & Synonym Matching:** Low-cost database lookup for clear-cut cases.
-  * **Agentic Semantic Matching:** Invoking **Bedrock AgentCore** only on misses or ambiguous terms.
+- **Server-Side Session Initialization:**
+  - **Backend Configuration:** Passing `playerParams`, `manifestParams` (mapped to `originParams` in **Datazoom**), and `reportingMode: "client"` during explicit session creation.
+  - **Client SDK Setup:** Creating a **MediaTailor** session with `trackingUrl`, attaching it to the **Datazoom** context (`attachMediaTailorSession`), and optionally starting **OM SDK** (`startOmidSessionClient`) with per-vendor `accessModeHandler` rules while playing via `manifestUrl`.
 
-* **Amazon Bedrock AgentCore Integration:** Utilizing optimized **invokeHarness** integrations, declarative system prompts, and Model Context Protocol (**MCP**) tools via **AgentCore Gateway**.
+- **Automated OM SDK Lifecycle & Verification:** Partner registration, `AdSession` creation (`owner=NATIVE`, `creative type=VIDEO`, `impression type=BEGIN_TO_RENDER`), view and event mapping, direct signal delivery to **Integral Ad Science**, **DoubleVerify**, and **Comscore**, and **GIVT**/**SIVT** invalid-traffic detection.
 
-* **Audit Trails & Lineage:** Storing full medical hierarchical paths and reasoning justifications to support regulatory compliance and clinical validation.
+- **Self-Serve & AI-Assisted Ad Operations:** Managing ad tags across regions and devices (**web**, **mobile**, and **CTV**) via dynamic macros, real-time validation, feature toggles, and natural-language ad-tag generation built on **Amazon Bedrock**.
 
 ## Knowledge Gained ##
-* **Bounded AI Design Patterns:** Deepened understanding of how to constrain generative models so they make local evaluations without determining global system flow.
+- **Restoring Ad Context in SSAI:** Deepened understanding of how polling a **MediaTailor** `trackingUrl` bridges server-side stream stitching with client-side viewability and event tracking.
 
-* **Serverless AI Architectures:** Mastered the integration of **AWS Step Functions**, **AWS Lambda**, **Bedrock AgentCore**, and **Aurora Serverless v2** for real-world production workloads.
+- **Client-Side Viewability & Fraud Signals:** Learned how **OM SDK** captures viewport geometry, pixel visibility, foreground/background state, and audio status alongside **GIVT** and **SIVT** checks across **iOS**, **Android**, web, and **CTV** devices.
 
-* **Healthcare Compliance Principles:** Learned how to meet stringent regulatory standards (such as **HIPAA** and **GxP**) through immutable execution histories and deterministic fallback mechanisms.
+- **Centralized Security & Toggle Control:** Understood how server-side session initialization keeps **CDN** tokens and **ADS** credentials off client apps while enabling centralized feature-toggle rollouts.
 
 ## Skills Developed ##
-* **State Machine Engineering:** Crafting fault-tolerant, auditable **AWS Step Functions** workflows with score-threshold routing and retry strategies.
+- **MediaTailor & Datazoom Integration:** Wiring **AWS Elemental MediaTailor** session tracking URLs with **Datazoom collector SDK** contexts and **OM SDK** client initialization hooks.
 
-* **Agent Harnessing & Tool Calling:** Defining scoped tool contracts, structuring semantic search queries, and leveraging **MCP-based integrations**.
+- **Cross-Platform Ad & Viewability Architecture:** Designing consistent ad-decisioning and measurement flows across **web**, **mobile**, and **CTV** environments without custom per-client SDK rewrites.
 
-* **Cloud Cost Optimization:** Implementing tiered data filtering to intercept repetitive tasks before they reach costly foundation model endpoints.
+- **Ad-Ops Workflow Streamlining:** Leveraging self-serve macro validation and **Amazon Bedrock**-assisted ad-tag generation to reduce configuration errors across multi-region catalogs.
 
 ## Reflection ##
-* The most compelling takeaway is that **generative AI yields the highest value when it is not the default execution layer**. AI should be reserved for judgment calls and semantic ambiguity rather than predictable data matching.
+- The most compelling takeaway is that **standardized measurement does not require every streaming provider to bear independent certification overhead** when certified SDKs and server-side orchestration are cleanly paired.
 
-* Enforcing governance outside the model—by keeping routing logic in the orchestrator—provides a blueprint for safely adopting AI in highly regulated, mission-critical industries.
+- Keeping session initialization and sensitive parameters on the server—while delegating real-time viewability signals to the client—gives publishers both operational control and advertiser-grade trust.
 
 ## Image
 ![Medical coding workflow solution architecture](/ManTMSE192168/images/L1.png)
 <p align="center"><em>Figure 1: Medical coding workflow solution architecture.</em></p>
 
-<br>
-
-![Medical coding decision flow with the three terminal outcomes in UML activity notation](/ManTMSE192168/images/L1.1.png)
-<p align="center"><em>Figure 2: Medical coding decision flow with the three terminal outcomes in UML activity notation.</em></p>
-
 ## Link ##
-- AWS Architecture Blog: [Automate medical coding with Step Functions and Amazon Bedrock AgentCore](https://aws.amazon.com/vi/blogs/architecture/automate-medical-coding-with-step-functions-and-amazon-bedrock-agentcore/)
-
-- Facebook Post: [Automate medical coding with Step Functions and Amazon Bedrock AgentCore](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2328653041232988/?rdid=aHJ2Y7kir5Vzkshe#)
+- AWS for M&E Blog: [Deltatre implements IAB Open Measurement with AWS Elemental MediaTailor and Datazoom client SDK enhancing ad measurement for server-side ad insertion](https://aws.amazon.com/vi/blogs/architecture/automate-medical-coding-with-step-functions-and-amazon-bedrock-agentcore/)
