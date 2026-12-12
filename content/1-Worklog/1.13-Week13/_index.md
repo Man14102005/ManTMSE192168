@@ -8,25 +8,25 @@ pre: " <b> 1.13. </b> "
 
 ### Week 13 Objectives:
 
-* Finalize the internship report, documentation, and presentation materials for the program wrap-up.
-* Verify all published pages, navigation order, diagrams, and image rendering on the report website.
+* Finalize all deliverables in the internship report, the final presentation deck, and supporting technical documentation.
+* Audit live rendering quality on the published website, covering navigation menu order, architecture diagrams, and visual assets.
 * Complete the 13-week internship program and review overall technical and professional takeaways.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
 | :---: | :---: | :---: | :---: | :--- |
-| **Mon** | - Do a detailed review of all worklogs, blog summaries, events, and workshop sections.<br>- Fix navigation ordering, image paths, and formatting issues in the Hugo report repository. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| **Tue** | - Verify Git commits, GitHub Actions builds, and live rendering on GitHub Pages.<br>- Refine the final presentation slides and key takeaways from the internship. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
-| **Wed** | - Rehearse the final internship presentation and review architecture and lab highlights.<br>- Check consistency between English and Vietnamese sections across the report. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| **Thu** | - Conduct a final end-to-end check of the internship report and supporting deliverables.<br>- Apply final refinements based on mentor and peer feedback. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| ***Fri** | - Wrap up all internship deliverables, submit final documentation, and complete the program.<br>- Review skills gained and outline next goals for AWS certifications and cloud/AI projects. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Mon** | - Resolve remaining menu ordering issues, image paths, and Markdown formatting in the Hugo repository.<br>- Cross-check all weekly worklogs, blog summaries, attended events, and workshop sections. | 07/12/2026 | 07/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Tue** | - Lock in the final presentation deck structure and consolidate key takeaways from the internship.<br>- Monitor Git commits, GitHub Actions build logs, and the live site deployed on GitHub Pages. | 08/12/2026 | 08/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
+| **Wed** | - Verify consistency between the English and Vietnamese sections across the entire report.<br>- Rehearse the final wrap-up presentation and review core architecture highlights and lab exercises. | 09/12/2026 | 09/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Thu** | - Incorporate final revisions based on feedback from mentors and teammates.<br>- Perform a full walkthrough of the published website and attached deliverables prior to submission. | 10/12/2026 | 10/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Fri** | - Submit all final deliverables, close out remaining items, and complete the internship program. | 11/12/2026 | 14/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Week 13 Achievements:
 
-* Completed and published the full internship report covering weekly worklogs, technical blogs, community events, and the AWS workshop project.
+* Published the complete internship report encompassing weekly worklogs, technical blog posts, community events, and AWS workshops.
 
-* Improved practical skills in using the AWS Management Console, AWS CLI, Infrastructure as Code, CI/CD, serverless, containers, and cloud monitoring following AWS best practices.
+* Strengthened hands-on proficiency across the AWS Management Console, AWS CLI, Infrastructure as Code, CI/CD, serverless, containers, and system monitoring following AWS best practices.
 
-* Gained an end-to-end understanding of how to design, deploy, monitor, and troubleshoot cloud architectures on AWS.
+* Developed a holistic perspective on designing, deploying, monitoring, and troubleshooting cloud architectures on AWS.
 
-* Successfully completed the 13-week First Cloud AI Journey internship program with a solid foundation in AWS Cloud Computing, ready for future AWS certifications and real-world cloud and AI projects.
+* Completed the 13-week First Cloud AI Journey internship with a solid foundation in AWS cloud computing, ready for upcoming AWS certifications and real-world cloud and AI initiatives.
