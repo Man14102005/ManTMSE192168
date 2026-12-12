@@ -6,8 +6,8 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-###  [Blog 1 - AUTOMATE MEDICAL CODING WITH STEP FUNCTIONSA AND AMAZON BEDROCK AGENTCORE](3.1-Blog1/)
-This blog demonstrates how to automate clinical medical coding by combining deterministic orchestration via **AWS Step Functions** with bounded AI reasoning using **Amazon Bedrock AgentCore**. It implements a cost-effective, safety-first workflow that prioritizes exact lookups and safety block-lists, only escalating ambiguous clinical terms to an AI agent for semantic evaluation while keeping all final routing decisions auditable and human-supervised.
+###  [Blog 1 - DELTATRE IMPLEMENTS IAB OPEN MEASUREMENT WITH AWS ELEMENTAL MEDIATAILOR AND DATAZOOM CLIENT SDK ENHANCING AD MEASUREMENT FOR SERVER-SIDE AD INSERTION](3.1-Blog1/)
+This blog explains how **Deltatre’s VESPER** platform pairs **AWS Elemental MediaTailor** with **Datazoom’s collector SDK** to bring **IAB Open Measurement (OM SDK)** ad viewability and fraud measurement to **server-side ad insertion (SSAI)** streaming workflows.
 
 ###  [Blog 2 - AWS OPS AGENT: THE NEXT EVOLUTION OF AWS DEVOPS AGENT](3.2-Blog2/)
 This blog introduces **AWS Ops Agent** (the evolution of **AWS DevOps Agent**), a unified AI command center for shifting from reactive to proactive operations across four key areas: deeper domain expertise (networking, FinOps, AI workloads, and Well-Architected optimization), expanded incident response (pre-deployment code risk analysis, cross-team coordination via Agent Space Constellations, and human-approved mitigation plans), centralized production intelligence, and enhanced customization including self-cleaning knowledge graph memories (**memory dreaming**), **quality evaluation dashboards, and native integrations across Slack, Teams, IDEs, and CloudWatch Omni**.
