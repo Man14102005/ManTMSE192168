@@ -9,58 +9,51 @@ pre: " <b> 3.1. </b> "
 # TỰ ĐỘNG HÓA MÃ HÓA THUẬT NGỮ Y KHOA VỚI STEP FUNCTIONS VÀ AMAZON BEDROCK AGENTCORE
 
 ## Tổng quan (Overview) ##
-Bài blog này trình bày cách tự động hóa quy trình mã hóa thuật ngữ y khoa lâm sàng bằng cách kết hợp điều phối luồng xử lý xác định qua **AWS Step Functions** với khả năng suy luận AI có giới hạn từ **Amazon Bedrock AgentCore**. Giải pháp triển khai một quy trình tối ưu chi phí và đặt an toàn lên hàng đầu: ưu tiên tra cứu chính xác cùng danh sách chặn an toàn, chỉ chuyển tiếp những thuật ngữ lâm sàng mơ hồ đến **AI Agent** để đánh giá ngữ nghĩa, đồng thời đảm bảo mọi quyết định định tuyến cuối cùng đều có thể kiểm toán và chịu sự giám sát của con người.
+Bài viết này minh họa cách nền tảng **Deltatre VESPER** tích hợp **AWS Elemental MediaTailor** với **Datazoom collector SDK** để đưa chuẩn đo lường mức độ hiển thị quảng cáo và lưu lượng truy cập không hợp lệ **IAB Open Measurement (OM SDK)** vào các luồng phát trực tuyến sử dụng **chèn quảng cáo phía máy chủ (SSAI)**. Giải pháp giúp nhà phát hành xác minh các tiêu chuẩn hiển thị **MRC** và **GroupM** cũng như nâng cao tỷ lệ **CPM** mà không cần tự xin chứng nhận **OM SDK** cho từng nền tảng hay để lộ tham số phiên nhạy cảm xuống thiết bị người dùng.
 
-## Quá trình nghiên cứu (Research Process) ##
-* **Xác định bài toán miền (Domain Problem Identification):** Nghiên cứu các thách thức cốt lõi trong xử lý dữ liệu thử nghiệm lâm sàng, nơi việc chuyển đổi các mô tả triệu chứng dạng chữ tự do (free-text verbatims) sang các từ điển y khoa tiêu chuẩn (**MedDRA**/**WHODrug**) mang tính sống còn đối với độ an toàn, nhưng lại bị đè nặng bởi các bước đánh giá thủ công, lặp đi lặp lại.
+## Quá trình nghiên cứu (Research Process) ## 
+- **Xác định bài toán miền ứng dụng:** Khảo sát điểm mù đo lường trong kiến trúc streaming **SSAI**, nơi việc ghép quảng cáo ở phía máy chủ khiến trình phát phía người dùng (client) không tải trực tiếp nội dung quảng cáo, gây khó khăn cho việc xác minh khả năng hiển thị, tỷ lệ xem hết và tính hợp lệ của lưu lượng.
 
-* **Đánh giá rủi ro & tính khả thi của AI (AI Risk & Feasibility Assessment):** Đánh giá rủi ro khi sử dụng các mô hình ngôn ngữ lớn (**LLM**) không ràng buộc, nhận diện các cạm bẫy như đường dẫn thực thi không xác định (non-deterministic), chi phí token cao và khó khăn trong việc tạo vết kiểm toán (**audit trails**) có thể tái hiện để phục vụ tuân thủ quy chuẩn.
+- **Đánh giá tiêu chuẩn hiển thị & chứng nhận:** Phân tích các yêu cầu hiển thị của **MRC** (50% điểm ảnh hiển thị liên tục trong 2 giây) và **GroupM** (100% điểm ảnh hiển thị trong ít nhất một nửa thời lượng quảng cáo kèm bật âm thanh), cùng chi phí kỹ thuật và gia hạn hằng năm để duy trì chứng nhận **IAB OM SDK** trên từng nền tảng phát.
 
-* **Định hình giải pháp kiến trúc (Architectural Framing):** Xây dựng nguyên tắc kiến trúc **"rẻ nhất trước, xác định trước"** (cheapest-first, deterministic-first):
-  * Thực thi nguyên tắc tách biệt mối quan tâm (**separation of concerns**), trong đó **Step Functions** nắm giữ trình tự và các cổng phê duyệt (approval gates), trong khi **AI Agent** hoạt động nghiêm ngặt trong một bước có giới hạn duy nhất.
-  * Tận dụng **Amazon Aurora PostgreSQL Serverless v2** với **pgvector** để hợp nhất dữ liệu từ điển tham chiếu quan hệ và vector nhúng ngữ nghĩa (embeddings) vào một nơi lưu trữ duy nhất.
+- **Định hình kiến trúc:** Xây dựng mô hình tích hợp hai URL tập trung cho **Deltatre VESPER**:
+  - Sử dụng cơ chế khởi tạo phiên phía máy chủ với **AWS Elemental MediaTailor** (`playerParams`, `manifestParams` và `reportingMode: "client"`) để tách biệt luồng phát video (`manifestUrl`) với luồng theo dõi quảng cáo phía client (`trackingUrl`).
+  - Ủy quyền vòng đời phiên **IAB OM SDK** và việc gửi tín hiệu (beacon) cho **Datazoom collector SDK**, đồng thời giữ token **CDN**, thông tin xác thực **ADS** và logic nhắm mục tiêu dưới sự kiểm soát của backend.
 
-## Các chủ đề chính (Main Topics Covered) ##
-* **Điều phối xác định vs. Suy luận có giới hạn (Deterministic Orchestration vs. Bounded Reasoning):** Thiết lập ranh giới rõ ràng giữa một máy trạng thái (**state machine**) có thể dự đoán được và khả năng suy luận xác suất của LLM.
+## Các chủ đề chính được đề cập (Main Topics Covered) ##
+- **Luồng đo lường SSAI hai URL:** Tách biệt việc ghép manifest **HLS**/**DASH** (`manifestUrl`) khỏi quá trình client định kỳ gửi yêu cầu (poll) lấy metadata quảng cáo và kích hoạt beacon theo mốc phát (`trackingUrl`).
 
-* **Quy trình phân tầng leo thang (Tiered Escalation Pipeline):**
-  * **Danh sách chặn an toàn (Safety Block-list):** Chặn ngay lập tức các thuật ngữ quá rộng hoặc tiềm ẩn nguy hiểm (ví dụ: *"HAEMORRHAGE"*) mà không cần gọi mô hình.
-  * **Khớp chính xác & Từ đồng nghĩa (Exact & Synonym Matching):** Tra cứu cơ sở dữ liệu chi phí thấp cho các trường hợp rõ ràng.
-  * **Khớp ngữ nghĩa bằng Agent (Agentic Semantic Matching):** Chỉ gọi **Bedrock AgentCore** đối với các trường hợp không tìm thấy hoặc thuật ngữ mơ hồ.
+- **Khởi tạo phiên phía máy chủ (Server-Side Session Initialization):**
+  - **Cấu hình Backend:** Truyền `playerParams`, `manifestParams` (ánh xạ sang `originParams` trong **Datazoom**) và `reportingMode: "client"` khi khởi tạo phiên tường minh.
+  - **Thiết lập Client SDK:** Tạo phiên **MediaTailor** bằng `trackingUrl`, gắn vào ngữ cảnh **Datazoom** (`attachMediaTailorSession`), tùy chọn khởi chạy **OM SDK** (`startOmidSessionClient`) với quy tắc `accessModeHandler` theo từng nhà cung cấp xác minh, đồng thời phát video qua `manifestUrl`.
 
-* **Tích hợp Amazon Bedrock AgentCore:** Sử dụng cơ chế tích hợp **invokeHarness** tối ưu hóa, khai báo system prompt rõ ràng và sử dụng các công cụ theo giao thức ngữ cảnh mô hình (**MCP**) thông qua **AgentCore Gateway**.
+- **Vòng đời OM SDK & Xác minh tự động:** Đăng ký đối tác chứng nhận, khởi tạo `AdSession` (`owner=NATIVE`, `creative type=VIDEO`, `impression type=BEGIN_TO_RENDER`), ánh xạ giao diện và sự kiện phát, gửi trực tiếp tín hiệu đo lường tới **Integral Ad Science**, **DoubleVerify**, **Comscore**, cùng cơ chế phát hiện lưu lượng không hợp lệ **GIVT**/**SIVT**.
 
-* **Vết kiểm toán & Nguồn gốc dữ liệu (Audit Trails & Lineage):** Lưu trữ toàn bộ đường dẫn phân cấp y tế và lý do giải thích cho quyết định, hỗ trợ việc tuân thủ quy định và thẩm định lâm sàng.
+- **Vận hành quảng cáo tự phục vụ & hỗ trợ bởi AI:** Quản lý thẻ quảng cáo (ad-tag) theo khu vực và thiết bị (**web**, **di động** và **CTV**) thông qua macro động, kiểm tra cú pháp thời gian thực, công tắc tính năng (feature toggle) và tạo ad-tag bằng ngôn ngữ tự nhiên trên nền **Amazon Bedrock**.
 
-## Kiến thức tiếp thu được (Knowledge Gained) ##
-* **Mô hình thiết kế Bounded AI (Bounded AI Design Patterns):** Hiểu sâu hơn về cách thiết lập ranh giới kiểm soát các mô hình tạo sinh, đảm bảo chúng chỉ đưa ra đánh giá cục bộ mà không tự ý quyết định luồng vận hành toàn cục của hệ thống.
+## Kiến thức thu được (Knowledge Gained) ##
+- **Khôi phục ngữ cảnh quảng cáo trong SSAI:** Hiểu sâu cách thức poll `trackingUrl` của **MediaTailor** kết nối quá trình ghép luồng phía máy chủ với việc theo dõi hiển thị và sự kiện ở phía client.
 
-* **Kiến trúc AI Serverless (Serverless AI Architectures):** Nắm vững cách tích hợp **AWS Step Functions**, **AWS Lambda**, **Bedrock AgentCore** và **Aurora Serverless v2** cho các khối lượng công việc thực tế trong môi trường production.
+- **Tín hiệu hiển thị & chống gian lận phía Client:** Nắm vững cách **OM SDK** thu thập thông số khung nhìn (viewport), tỷ lệ điểm ảnh hiển thị, trạng thái foreground/background và mức âm lượng kết hợp kiểm tra **GIVT** và **SIVT** trên các thiết bị **iOS**, **Android**, web và **CTV**.
 
-* **Nguyên tắc tuân thủ y tế (Healthcare Compliance Principles):** Học cách đáp ứng các tiêu chuẩn khắt khe (như **HIPAA** và **GxP**) thông qua lịch sử thực thi bất biến và các cơ chế xử lý dự phòng xác định.
+- **Bảo mật tập trung & Kiểm soát qua Feature Toggle:** Hiểu rõ cách khởi tạo phiên phía máy chủ giúp giữ token **CDN** và thông tin xác thực **ADS** tách biệt khỏi ứng dụng client, đồng thời cho phép bật/tắt tích hợp tập trung.
 
 ## Kỹ năng phát triển (Skills Developed) ##
-* **Kỹ thuật xây dựng State Machine (State Machine Engineering):** Thiết kế quy trình **AWS Step Functions** có khả năng chịu lỗi, hỗ trợ kiểm toán, định tuyến dựa trên ngưỡng điểm tin cậy và cấu hình chiến lược thử lại (retry).
+- **Tích hợp MediaTailor & Datazoom:** Kết nối URL theo dõi phiên của **AWS Elemental MediaTailor** với ngữ cảnh **Datazoom collector SDK** và các hook khởi tạo **OM SDK** phía client.
 
-* **Quản trị Agent & Gọi công cụ (Agent Harnessing & Tool Calling):** Định nghĩa các ràng buộc công cụ (tool contracts) chặt chẽ, cấu trúc câu truy vấn tìm kiếm ngữ nghĩa và tích hợp qua giao thức **MCP**.
+- **Kiến trúc quảng cáo & đo lường đa nền tảng:** Thiết kế luồng phân phối và đo lường quảng cáo nhất quán trên **web**, **di động** và **CTV** mà không cần viết lại SDK tùy chỉnh cho từng ứng dụng client.
 
-* **Tối ưu hóa chi phí Cloud (Cloud Cost Optimization):** Triển khai cơ chế lọc dữ liệu phân tầng nhằm chặn các tác vụ lặp lại trước khi chúng chạm tới các endpoint mô hình nền tảng đắt đỏ.
+- **Tối ưu quy trình vận hành quảng cáo (Ad-Ops):** Ứng dụng kiểm tra macro tự phục vụ và tạo ad-tag hỗ trợ bởi **Amazon Bedrock** để giảm sai sót cấu hình trên danh mục nội dung đa khu vực.
 
-## Chiêm nghiệm & Đánh giá (Reflection) ##
-* Bài học đắt giá nhất là **AI tạo sinh mang lại giá trị cao nhất khi nó không phải là tầng thực thi mặc định**. AI nên được dành riêng cho các tình huống cần đánh giá ngữ cảnh và giải quyết sự mơ hồ ngữ nghĩa, thay vì dùng cho các tác vụ so khớp dữ liệu có thể đoán trước.
+## Bài học & Đánh giá (Reflection) ##
+- Bài học giá trị nhất là **đo lường chuẩn hóa không đòi hỏi mọi nhà cung cấp dịch vụ streaming phải tự gánh chi phí chứng nhận độc lập** khi kết hợp khéo léo các SDK đã đạt chuẩn với lớp điều phối phía máy chủ.
 
-* Việc áp đặt cơ chế quản trị ra bên ngoài mô hình—bằng cách giữ logic định tuyến hoàn toàn trong bộ điều phối (**orchestrator**)—chính là bản thiết kế chuẩn mực để đưa AI vào các ngành công nghiệp đòi hỏi độ chính xác và tính tuân thủ cao một cách an toàn.
+- Giữ khâu khởi tạo phiên và các tham số nhạy cảm ở phía máy chủ—trong khi giao việc thu thập tín hiệu hiển thị thời gian thực cho client—mang lại cho nhà phát hành cả quyền kiểm soát vận hành lẫn sự tin cậy đạt chuẩn từ nhà quảng cáo.
 
 ## Hình ảnh
-![Kiến trúc giải pháp quy trình mã hóa y tế](/ManTMSE192168/images/L1.png)
-<p align="center"><em>Hình 1: Kiến trúc giải pháp quy trình mã hóa y tế.</em></p>
-
-<br>
-
-![Quy trình ra quyết định mã hóa y tế với ba kết quả cuối cùng, thể hiện bằng ký hiệu hoạt động UML](/images/L1.1.png)
-<p align="center"><em>Hình 2: Quy trình ra quyết định mã hóa y tế với ba kết quả cuối cùng, được thể hiện theo ký hiệu hoạt động UML.</em></p>
+![Kiến trúc giải pháp quy trình mã hóa y tế](/ManTMSE192168/images/blog1.png)
+<p align="center"><em>Hình 1: Kiến trúc nền tảng Deltatre VESPER.</em></p>
 
 ## Link ##
-- AWS Architecture Blog: [Tự động hóa mã hóa y tế với Step Functions và Amazon Bedrock AgentCore](https://aws.amazon.com/vi/blogs/architecture/automate-medical-coding-with-step-functions-and-amazon-bedrock-agentcore/)
+- AWS for M&E Blog: [Deltatre triển khai tiêu chuẩn IAB Open Measurement cùng với AWS Elemental MediaTailor và bộ công cụ phát triển phần mềm (SDK) phía khách hàng của Datazoom, giúp tăng cường khả năng đo lường quảng cáo đối với phương thức chèn quảng cáo phía máy chủ (server-side ad insertion).](https://aws.amazon.com/vi/blogs/media/deltatre-implements-iab-open-measurement-with-aws-elemental-mediatailor-and-datazoom-client-sdk-enhancing-ad-measurement-for-server-side-ad-insertion/)
 
-- Bài đăng Facebook trên AWS Study Group VN: [Tự động hóa mã hóa y tế với Step Functions và Amazon Bedrock AgentCore](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2328653041232988/?rdid=aHJ2Y7kir5Vzkshe#)
