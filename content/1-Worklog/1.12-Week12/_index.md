@@ -10,6 +10,7 @@ pre: " <b> 1.12. </b> "
 * Review and consolidate the core AWS knowledge gained from Week 1 to Week 11.
 * Practice launching an integrated AWS architecture by connecting multiple services studied during the internship.
 * Organize hands-on lab notes, screenshots, and workshop documentation for the internship report.
+* Evaluate the features of the integrated AWS system.
 
 ### Tasks to be carried out this week:
 | Day | Task | Start Date | Completion Date | Reference Material |
@@ -18,7 +19,7 @@ pre: " <b> 1.12. </b> "
 | **Tue** | - Review core AWS services used during the program, including EC2, VPC, S3, RDS, IAM, and CloudFormation.<br>- Practice launching a multi-service AWS setup using everything learned in previous weeks. | 01/12/2026 | 01/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 | **Wed** | - Double-check that the launched system operates properly across services.<br>- Verify connectivity, permissions, and monitoring settings.<br>- Record any configuration issues found along with how they were resolved. | 02/12/2026 | 02/12/2026 | https://cloudjourney.awsstudygroup.com/3-operate/ |
 | **Thu** | - Update weekly worklogs, workshop summaries, and blog posts in the internship report.<br>- Collect and organize screenshots, architecture diagrams, and lab outputs. | 03/12/2026 | 03/12/2026 | https://cloudjourney.awsstudygroup.com/ |
-| **Fri** | - Review progress across all report sections and prepare draft presentation slides.<br>- Identify remaining items to finalize in the final week of the internship. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
+| **Fri** | - Review progress across all report sections and prepare draft presentation slides.<br>- Identify remaining items to finalize in the final week of the internship.<br>- Evaluate the system and the features included in the project. | 04/12/2026 | 04/12/2026 | https://cloudjourney.awsstudygroup.com/ |
 
 ### Week 12 Achievements:
 
